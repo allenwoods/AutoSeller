@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AutoSeller - Home &amp; Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo 600
+                        secondary: "#10B981", // Emerald 500
+                        danger: "#EF4444", // Red 500
+                        "background-light": "#F3F4F6", // Gray 100
+                        "background-dark": "#0F172A", // Slate 900
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1E293B", // Slate 800
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem", // 12px
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                        'glow': '0 0 15px rgba(79, 70, 229, 0.15)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-display antialiased selection:bg-primary selection:text-white transition-colors duration-300">
+<div class="max-w-md mx-auto min-h-screen relative flex flex-col bg-background-light dark:bg-background-dark overflow-hidden shadow-2xl">
+<header class="flex items-center justify-between px-5 py-4 bg-surface-light dark:bg-surface-dark sticky top-0 z-20 shadow-sm transition-colors duration-300">
+<button class="p-2 -ml-2 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition-colors">
+<span class="material-icons-round text-2xl">menu</span>
+</button>
+<div class="flex-1 mx-4 relative">
+<span class="material-icons-round absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500 text-lg">search</span>
+<input class="w-full bg-gray-100 dark:bg-slate-700 text-sm py-2.5 pl-10 pr-4 rounded-full border-none focus:ring-2 focus:ring-primary dark:text-white placeholder-gray-400 dark:placeholder-gray-500 transition-all" placeholder="Search here..." type="text"/>
+</div>
+<button class="relative group">
+<div class="w-9 h-9 rounded-full bg-gradient-to-br from-primary to-indigo-400 p-[2px]">
+<img alt="User Avatar" class="rounded-full w-full h-full object-cover border-2 border-white dark:border-slate-800" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaTDrrIzB7GwSRysTU4hkEba3_D2AyU0DqHuR51M5TjcnPTqSeugMXW7aN5G2zAFkzKpMV6_p1tZdBG7kp1El3sXvDS4Sj0XKPt13VeSO09VwsFIKM_4b89glfnJcswrkKj7OOXWA5jjFb0Ng43zy8If0T0lMCCEjM3jmEqtu7TUcdLKckVVBZSTrWH666hOfohiuAFBY4TKyQtzb1kct2eN8mAGJrl3OrhS2zgRK6d1SufSYWtl2TNo2-mguyT7X5yH2kKei3pg"/>
+</div>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto px-5 pt-6 pb-24 scrollbar-hide">
+<section class="mb-8">
+<h1 class="text-2xl font-bold mb-4 text-slate-900 dark:text-white leading-tight">
+                    What do you want to <span class="text-primary">sell?</span>
+</h1>
+<div class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-soft dark:shadow-none border border-gray-200 dark:border-slate-700 transition-colors duration-300 relative group focus-within:ring-2 focus-within:ring-primary/20 focus-within:border-primary">
+<textarea class="w-full bg-transparent border-none p-0 text-base resize-none focus:ring-0 min-h-[100px] text-slate-700 dark:text-slate-200 placeholder-gray-400 dark:placeholder-gray-500 mb-12" placeholder="Who to sell? Why people buy? How much will they pay?"></textarea>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between border-t border-gray-100 dark:border-slate-700 pt-3">
+<div class="flex items-center space-x-1">
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 text-gray-400 hover:text-primary transition-colors" title="Add File">
+<span class="material-icons-round text-xl">attach_file</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 text-gray-400 hover:text-primary transition-colors" title="Add Image">
+<span class="material-icons-round text-xl">image</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 text-gray-400 hover:text-primary transition-colors" title="Add URL">
+<span class="material-icons-round text-xl">link</span>
+</button>
+</div>
+<div class="flex items-center space-x-2">
+<span class="text-[10px] font-medium text-gray-400 dark:text-gray-500 hidden sm:inline-block">shift + enter</span>
+<button class="bg-primary hover:bg-indigo-700 text-white p-2 rounded-xl shadow-lg shadow-indigo-500/30 transition-transform active:scale-95 flex items-center justify-center w-10 h-10">
+<span class="material-icons-round text-xl -ml-0.5">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<button class="flex items-center space-x-1.5 px-3 py-1.5 bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-600 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 shadow-sm hover:border-primary dark:hover:border-primary transition-colors">
+<span class="material-icons-round text-sm text-primary">psychology</span>
+<span>Deep research</span>
+</button>
+<button class="flex items-center space-x-1.5 px-3 py-1.5 bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-600 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 shadow-sm hover:border-primary dark:hover:border-primary transition-colors">
+<span class="material-icons-round text-sm text-secondary">auto_graph</span>
+<span>Auto-Optimize</span>
+</button>
+</div>
+</section>
+<section class="mb-8">
+<div class="flex items-center justify-between mb-3">
+<h2 class="text-lg font-bold text-slate-900 dark:text-white">Daily Briefing</h2>
+<span class="text-xs font-medium text-primary bg-indigo-50 dark:bg-indigo-900/30 px-2 py-1 rounded-md">New Insights</span>
+</div>
+<div class="bg-gradient-to-br from-indigo-500 to-purple-600 rounded-2xl p-5 text-white shadow-lg relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-white opacity-5 rounded-full -mr-10 -mt-10 blur-xl"></div>
+<div class="relative z-10">
+<div class="flex items-start gap-3 mb-3">
+<div class="bg-white/20 p-2 rounded-lg backdrop-blur-sm">
+<span class="material-icons-round text-xl">tips_and_updates</span>
+</div>
+<div>
+<h3 class="font-semibold text-sm opacity-90">Hot Lead Opportunity</h3>
+<p class="text-xs text-indigo-100 mt-1">3 customers in the "Electronics" segment are showing high engagement. Try the "Soft Female Voice" strategy.</p>
+</div>
+</div>
+<div class="h-px bg-white/20 my-3"></div>
+<div class="flex items-center justify-between text-xs font-medium text-indigo-100">
+<span>Communication Style Tip: Be Direct</span>
+<button class="flex items-center gap-1 hover:text-white transition-colors">
+                                View Full Brief <span class="material-icons-round text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Dashboard</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 bg-surface-light dark:bg-surface-dark p-5 rounded-2xl shadow-soft dark:shadow-none border border-gray-100 dark:border-slate-700 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="p-3 bg-blue-50 dark:bg-blue-900/30 rounded-xl text-blue-600 dark:text-blue-400">
+<span class="material-icons-round text-2xl">inventory_2</span>
+</div>
+<div>
+<p class="text-2xl font-bold text-slate-900 dark:text-white">4</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium uppercase tracking-wide">Active Items</p>
+</div>
+</div>
+<div class="h-10 w-px bg-gray-200 dark:bg-slate-700"></div>
+<div class="flex items-center gap-3">
+<div class="p-3 bg-purple-50 dark:bg-purple-900/30 rounded-xl text-purple-600 dark:text-purple-400">
+<span class="material-icons-round text-2xl">public</span>
+</div>
+<div>
+<p class="text-2xl font-bold text-slate-900 dark:text-white">37</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium uppercase tracking-wide">Countries</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-soft dark:shadow-none border border-gray-100 dark:border-slate-700 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-2">
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Turn Rate</p>
+<span class="material-icons-round text-green-500 text-sm bg-green-50 dark:bg-green-900/20 rounded-full p-0.5">trending_up</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">30%</h3>
+<p class="text-[10px] text-green-500 font-medium mt-1">+2.4% this week</p>
+</div>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-soft dark:shadow-none border border-gray-100 dark:border-slate-700 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-2">
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Positive Rating</p>
+<span class="material-icons-round text-green-500 text-sm bg-green-50 dark:bg-green-900/20 rounded-full p-0.5">trending_up</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">80%</h3>
+<p class="text-[10px] text-green-500 font-medium mt-1">Excellent feedback</p>
+</div>
+</div>
+<div class="col-span-2 bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-soft dark:shadow-none border border-gray-100 dark:border-slate-700 flex items-center justify-between">
+<div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400 mb-1">Service Calls</p>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">10</h3>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-medium text-red-500 bg-red-50 dark:bg-red-900/20 px-2 py-1 rounded-lg flex items-center gap-1">
+<span class="material-icons-round text-sm">trending_down</span>
+<span>-12%</span>
+</span>
+<div class="flex gap-0.5 items-end h-8 opacity-50">
+<div class="w-1 bg-red-400 rounded-t h-3"></div>
+<div class="w-1 bg-red-400 rounded-t h-5"></div>
+<div class="w-1 bg-red-400 rounded-t h-2"></div>
+<div class="w-1 bg-red-400 rounded-t h-4"></div>
+<div class="w-1 bg-red-400 rounded-t h-6"></div>
+<div class="w-1 bg-red-400 rounded-t h-3"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-slate-700 absolute bottom-0 w-full z-30 pb-safe">
+<div class="flex justify-around items-center h-16 px-2">
+<a class="flex flex-col items-center justify-center w-full h-full text-primary" href="#">
+<span class="material-icons-round text-2xl mb-0.5">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 dark:text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors" href="#">
+<span class="material-icons-round text-2xl mb-0.5">people</span>
+<span class="text-[10px] font-medium">Customers</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 dark:text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors" href="#">
+<span class="material-icons-round text-2xl mb-0.5">inventory_2</span>
+<span class="text-[10px] font-medium">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 dark:text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors" href="#">
+<span class="material-icons-round text-2xl mb-0.5">lightbulb</span>
+<span class="text-[10px] font-medium">Strategies</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 dark:text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors" href="#">
+<span class="material-icons-round text-2xl mb-0.5">more_horiz</span>
+<span class="text-[10px] font-medium">More</span>
+</a>
+</div>
+</nav>
+<div class="h-5 bg-surface-light dark:bg-surface-dark w-full absolute bottom-0 z-20"></div>
+</div>
+
+</body></html>

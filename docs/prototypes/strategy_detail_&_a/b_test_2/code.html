@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AutoSeller - Strategy Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo 600
+                        secondary: "#10B981", // Emerald 500
+                        alert: "#EF4444", // Red 500
+                        "background-light": "#F9FAFB", // Gray 50
+                        "background-dark": "#111827", // Gray 900
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#1F2937",
+                        "text-light": "#1F2937",
+                        "text-dark": "#F3F4F6",
+                        "muted-light": "#6B7280",
+                        "muted-dark": "#9CA3AF",
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                        'xl': "1rem",
+                        '2xl': "1.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>.hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark font-sans min-h-screen pb-24 transition-colors duration-200">
+<header class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800 px-4 py-3 flex items-center justify-between gap-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-muted-light dark:text-muted-dark">
+<span class="material-icons-outlined text-2xl">menu</span>
+</button>
+<div class="flex-1 relative">
+<span class="material-icons-outlined absolute left-3 top-1/2 -translate-y-1/2 text-muted-light dark:text-muted-dark text-xl">search</span>
+<input class="w-full bg-gray-100 dark:bg-gray-800 border-none rounded-full py-2 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary dark:text-white placeholder-gray-400" placeholder="Search strategies..." type="text"/>
+</div>
+<div class="h-9 w-9 rounded-full bg-gradient-to-tr from-primary to-purple-500 p-[2px]">
+<img alt="User Profile" class="rounded-full h-full w-full object-cover border-2 border-white dark:border-gray-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLS3s1uq75eXxJzMAueHtUuuIFTVlQMY3AOUWQ7dWNp_-uVztSbAxWcpNU8TM6jXhNT_0VcfNIbmPQattpTevyr-UKiI7ICmi6ZyIZPdsHS1pQUcBOOkcZh6MCFd0uC9UFI3nvu1M-SUliNcGgIPAVy3svH8fChmK3pvT6dzyBXwXWlBZYqQclDGZ6cqSC7bRGSdQAYu3OmJLM8FFG5qmZmUSpzcMz0tvaVv1q2dA_HeydXPGi_JFYmlF-qaORleSQFWUURxntJA"/>
+</div>
+</header>
+<main class="px-4 py-6 space-y-6">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 border border-green-200 dark:border-green-800">Active</span>
+<span class="text-xs text-muted-light dark:text-muted-dark">Updated 2h ago</span>
+</div>
+<h1 class="text-2xl font-bold tracking-tight">Outbound SaaS V2</h1>
+<p class="text-sm text-muted-light dark:text-muted-dark mt-1">High-touch sequence for enterprise leads.</p>
+</div>
+<button class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-muted-light dark:text-muted-dark transition-colors">
+<span class="material-icons-outlined">edit</span>
+</button>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-3">
+<h2 class="text-sm font-semibold uppercase tracking-wider text-muted-light dark:text-muted-dark">Automation Level</h2>
+<span class="material-icons-outlined text-gray-400 text-sm">info</span>
+</div>
+<div class="flex bg-gray-100 dark:bg-gray-900 rounded-xl p-1 relative">
+<button class="flex-1 py-2 px-3 text-center text-sm font-medium rounded-lg text-muted-light dark:text-muted-dark hover:text-primary transition-colors">
+                    L2
+                </button>
+<button class="flex-1 py-2 px-3 text-center text-sm font-semibold rounded-lg bg-white dark:bg-gray-800 text-primary shadow-sm border border-gray-200 dark:border-gray-700 relative z-10">
+                    L3
+                    <span class="block text-[10px] font-normal text-muted-light dark:text-muted-dark leading-none mt-0.5">Semi-Auto</span>
+</button>
+<button class="flex-1 py-2 px-3 text-center text-sm font-medium rounded-lg text-muted-light dark:text-muted-dark hover:text-primary transition-colors">
+                    L4
+                </button>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-semibold text-lg">Target Profiles</h3>
+<button class="text-primary text-sm font-medium">View All</button>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar pb-2">
+<div class="flex flex-col items-center min-w-[70px]">
+<div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-700 dark:to-gray-800 mb-2">
+<img alt="CTO Tech" class="w-full h-full rounded-full object-cover border-2 border-white dark:border-gray-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1EwII9o0xMvRFh13ndg9bJI1brLFXFcUx1ELML7V5wLSB5pBnRuQjjEr4ja_6badoBSGqZB_j3JqsSe34pSrdrPsDR_4kUpO8EEKMy9YEy1SbwXf3acnYXBH0rBEM8TWvgybC8njd7Q_CGbhf79u6glT2d0-XsRLrNYPPCGx8-eJgOMcQ9QW8BQm-Nf-g4Kcgf-IaBd8V5AjqnpKA9pSyPwl8Sf91Q7YI-7TW_zkmRlxyRl9g8pNINIqTmhZfxT3nDNIWlIuCvw"/>
+</div>
+<span class="text-xs font-medium text-center truncate w-full">Tech CTOs</span>
+</div>
+<div class="flex flex-col items-center min-w-[70px]">
+<div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-700 dark:to-gray-800 mb-2">
+<img alt="Founders" class="w-full h-full rounded-full object-cover border-2 border-white dark:border-gray-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwOmlHUumhOUlRDJVhmVgzqSVz7CVaLGyoqN3GgHUZhho4OWKDuqaicpHkq7A6t_VY2Y483Ixe-eZFhMAQjQAGiEzHv3quvBU1mXuV5rqAN4baWRWJ50F976V3s4v6B3mAHboygWatOsE7Ihj1ewqGEZW4zm1BlO3gQv2JlFDvz6MeVU852EOGmHG2aMWxXsV_L79bAK7STTpoESBiZT9WInWQVxiRcY_k9IIE6zvnVR3Ki68EeY14ZWCbyFXDsPplZnKfJimm_A"/>
+</div>
+<span class="text-xs font-medium text-center truncate w-full">Founders</span>
+</div>
+<div class="flex flex-col items-center min-w-[70px]">
+<div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-700 dark:to-gray-800 mb-2">
+<img alt="Sales VP" class="w-full h-full rounded-full object-cover border-2 border-white dark:border-gray-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDowWKgXWIbet-9cStGJ1Lh_snJYUh-WQVrBi4ipBG9WnTcWrZ-fwBih3-3BNOcK4mPVy57RZaNjcNihtZwmV3Bu9IO732vezmno0clUv-Y9ZFu9-UbmHo_Nts4t8DzCCvQMEpOHRPDkm1uwlZwH5wkBYrHP1Lj3bRgePdK-jgJboukpk7J7fLCBRKWLvgCSYewJssd7H6-gbJ4tFralCc93eI_0_mXUlJP_C_2CxpF7F2h3i23GM1HiSw-cTZmErqKpbyc32B9aw"/>
+</div>
+<span class="text-xs font-medium text-center truncate w-full">Sales VPs</span>
+</div>
+<div class="flex flex-col items-center min-w-[70px]">
+<button class="w-14 h-14 rounded-full border-2 border-dashed border-gray-300 dark:border-gray-700 flex items-center justify-center text-gray-400 mb-2 hover:border-primary hover:text-primary transition-colors">
+<span class="material-icons-outlined">add</span>
+</button>
+<span class="text-xs text-muted-light dark:text-muted-dark">Add New</span>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-semibold text-lg flex items-center gap-2">
+<span class="material-icons-outlined text-primary">account_tree</span>
+                    Workflow
+                </h3>
+<span class="text-xs bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded text-muted-light dark:text-muted-dark">4 Steps</span>
+</div>
+<div class="relative pl-4 space-y-8 before:absolute before:left-[27px] before:top-4 before:bottom-4 before:w-0.5 before:bg-gradient-to-b before:from-primary before:via-gray-200 before:to-gray-200 dark:before:via-gray-700 dark:before:to-gray-800">
+<div class="relative flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-primary border-4 border-white dark:border-gray-800 shrink-0 z-10 flex items-center justify-center">
+<div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+</div>
+<div class="flex-1 bg-gray-50 dark:bg-gray-800/50 p-3 rounded-xl border border-gray-100 dark:border-gray-700/50">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-bold text-primary uppercase">Opening</span>
+<span class="text-[10px] text-muted-light dark:text-muted-dark">15s</span>
+</div>
+<p class="text-sm font-medium">Value Proposition Intro</p>
+</div>
+</div>
+<div class="relative flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-primary border-4 border-white dark:border-gray-800 shrink-0 z-10 flex items-center justify-center">
+<div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+</div>
+<div class="flex-1 bg-gray-50 dark:bg-gray-800/50 p-3 rounded-xl border border-gray-100 dark:border-gray-700/50">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-bold text-indigo-400 uppercase">Discovery</span>
+<span class="text-[10px] text-muted-light dark:text-muted-dark">45s</span>
+</div>
+<p class="text-sm font-medium">Pain Point Qualification</p>
+</div>
+</div>
+<div class="relative flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-gray-300 dark:bg-gray-600 border-4 border-white dark:border-gray-800 shrink-0 z-10"></div>
+<div class="flex-1 bg-gray-50 dark:bg-gray-800/50 p-3 rounded-xl border border-gray-100 dark:border-gray-700/50 opacity-80">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-bold text-orange-400 uppercase">Objection</span>
+<span class="material-icons-outlined text-[10px] text-muted-light">shuffle</span>
+</div>
+<p class="text-sm font-medium text-muted-light dark:text-muted-dark">Price &amp; Timing Branch</p>
+</div>
+</div>
+<div class="relative flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-gray-300 dark:bg-gray-600 border-4 border-white dark:border-gray-800 shrink-0 z-10"></div>
+<div class="flex-1 bg-gray-50 dark:bg-gray-800/50 p-3 rounded-xl border border-gray-100 dark:border-gray-700/50 opacity-60">
+<span class="text-xs font-bold text-green-500 uppercase block mb-1">Close</span>
+<p class="text-sm font-medium text-muted-light dark:text-muted-dark">Meeting Scheduling</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-4 py-2 flex items-center justify-center gap-2 text-sm text-primary font-medium hover:bg-indigo-50 dark:hover:bg-indigo-900/20 rounded-lg transition-colors">
+<span>View Full Decision Tree</span>
+<span class="material-icons-outlined text-base">arrow_forward</span>
+</button>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-3">A/B Test Results</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-primary/30 dark:border-primary/50 relative overflow-hidden">
+<div class="absolute top-0 left-0 bg-primary text-white text-[10px] font-bold px-2 py-1 rounded-br-lg">CURRENT WINNER</div>
+<div class="mt-4 flex justify-between items-start mb-2">
+<div>
+<h4 class="font-bold text-base">Variant A</h4>
+<p class="text-xs text-muted-light dark:text-muted-dark">"Empathetic Approach"</p>
+</div>
+<div class="text-right">
+<span class="block text-xl font-bold text-secondary">24%</span>
+<span class="text-[10px] text-muted-light dark:text-muted-dark">Conversion</span>
+</div>
+</div>
+<div class="space-y-2 mt-3">
+<div>
+<div class="flex justify-between text-[10px] text-muted-light dark:text-muted-dark mb-1">
+<span>Response Rate</span>
+<span>68%</span>
+</div>
+<div class="w-full h-1.5 bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-blue-500 w-[68%] rounded-full"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-[10px] text-muted-light dark:text-muted-dark mb-1">
+<span>Call Duration</span>
+<span>3m 45s</span>
+</div>
+<div class="w-full h-1.5 bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-purple-500 w-[55%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 opacity-90">
+<div class="mt-4 flex justify-between items-start mb-2">
+<div>
+<h4 class="font-bold text-base text-muted-light dark:text-muted-dark">Variant B</h4>
+<p class="text-xs text-muted-light dark:text-muted-dark">"Direct Pitch"</p>
+</div>
+<div class="text-right">
+<span class="block text-xl font-bold text-gray-500 dark:text-gray-400">18%</span>
+<span class="text-[10px] text-muted-light dark:text-muted-dark">Conversion</span>
+</div>
+</div>
+<div class="space-y-2 mt-3">
+<div>
+<div class="flex justify-between text-[10px] text-muted-light dark:text-muted-dark mb-1">
+<span>Response Rate</span>
+<span>42%</span>
+</div>
+<div class="w-full h-1.5 bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-gray-400 dark:bg-gray-600 w-[42%] rounded-full"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-[10px] text-muted-light dark:text-muted-dark mb-1">
+<span>Call Duration</span>
+<span>1m 20s</span>
+</div>
+<div class="w-full h-1.5 bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-gray-400 dark:bg-gray-600 w-[20%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-3 py-3 border border-dashed border-gray-300 dark:border-gray-700 rounded-xl text-sm font-medium text-muted-light dark:text-muted-dark hover:border-primary hover:text-primary transition-colors flex items-center justify-center gap-2">
+<span class="material-icons-outlined text-base">science</span>
+                Start New Experiment
+            </button>
+</div>
+</main>
+<nav class="fixed bottom-0 w-full bg-card-light dark:bg-card-dark border-t border-gray-200 dark:border-gray-800 pb-safe pt-2 px-6 z-50">
+<div class="flex justify-between items-center mb-1">
+<button class="flex flex-col items-center gap-1 p-2 text-muted-light dark:text-muted-dark hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-icons-outlined text-2xl">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-muted-light dark:text-muted-dark hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-icons-outlined text-2xl">people</span>
+<span class="text-[10px] font-medium">Customers</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-muted-light dark:text-muted-dark hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-icons-outlined text-2xl">inventory_2</span>
+<span class="text-[10px] font-medium">Products</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-primary dark:text-primary transition-colors">
+<span class="material-icons-outlined text-2xl">lightbulb</span>
+<span class="text-[10px] font-medium">Strategies</span>
+</button>
+</div>
+<div class="h-5 w-full"></div>
+</nav>
+<div class="fixed bottom-24 right-4 z-40">
+<button class="bg-primary hover:bg-indigo-700 text-white w-14 h-14 rounded-full shadow-lg shadow-indigo-500/30 flex items-center justify-center transition-transform hover:scale-105">
+<span class="material-icons-outlined text-2xl">play_arrow</span>
+</button>
+</div>
+
+</body></html>

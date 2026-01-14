@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Custom Persona Editor</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#6366F1", // Purple-blue accent (Indigo)
+                        "primary-dark": "#4F46E5",
+                        "primary-light": "#EEF2FF", // Very light indigo for backgrounds
+                        "background-light": "#F9FAFB", // Very light gray/white background
+                        "surface-white": "#FFFFFF",
+                        "text-primary": "#1E293B", // Dark slate for main text
+                        "text-secondary": "#64748B", // Medium slate for secondary text
+                        "border-light": "#E2E8F0", // Light border
+                    },
+                    fontFamily: {
+                        display: ["Manrope", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.625rem",   
+                        xl: "0.875rem",   
+                        '2xl': "1rem",    
+                        '3xl': "1.5rem",
+                        full: "9999px"
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(99, 102, 241, 0.15)', // Purple-blue tinted shadow
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.04)',
+                    }
+                }
+            }
+        };
+    </script>
+<style>
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CBD5E1; 
+            border-radius: 10px;
+        }
+        body {min-height: 100vh;
+            min-height: 100dvh; 
+        }.material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light font-display text-text-primary overflow-x-hidden antialiased selection:bg-primary/20">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto bg-background-light shadow-2xl overflow-hidden border-x border-border-light">
+<div class="sticky top-0 z-30 flex items-center bg-background-light/90 px-4 py-3 justify-between backdrop-blur-xl border-b border-border-light/60">
+<button class="text-text-primary flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 active:scale-95 transition-all">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h2 class="text-text-primary text-[17px] font-bold leading-tight tracking-wide flex-1 text-center pr-10 uppercase opacity-90">Custom Persona</h2>
+</div>
+<div class="flex-1 overflow-y-auto custom-scrollbar">
+<div class="px-5 pt-6 pb-2">
+<h1 class="text-2xl font-bold text-text-primary mb-2">Edit Persona</h1>
+<p class="text-text-secondary text-sm font-medium leading-relaxed">Define the voice, tone, and style for your AI agent to mimic.</p>
+</div>
+<div class="px-5 pt-4 pb-48 space-y-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-text-secondary ml-1">Persona Name</label>
+<input class="w-full bg-surface-white border border-border-light rounded-2xl px-4 py-3.5 text-text-primary font-semibold focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all placeholder:text-gray-300 shadow-sm" placeholder="e.g. Friendly Helper" type="text" value="Technical Expert"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-text-secondary ml-1">Core Values</label>
+<div class="w-full bg-surface-white border border-border-light rounded-2xl px-3 py-3 shadow-sm focus-within:ring-2 focus-within:ring-primary/20 focus-within:border-primary transition-all flex flex-wrap gap-2 min-h-[56px]">
+<div class="flex items-center gap-1.5 bg-primary-light text-primary border border-primary/20 px-3 py-1.5 rounded-lg animate-fadeIn">
+<span class="text-sm font-bold">Direct</span>
+<button class="flex items-center justify-center hover:bg-primary/10 rounded-full size-4 transition-colors">
+<span class="material-symbols-outlined text-[14px] font-bold">close</span>
+</button>
+</div>
+<div class="flex items-center gap-1.5 bg-primary-light text-primary border border-primary/20 px-3 py-1.5 rounded-lg">
+<span class="text-sm font-bold">Technical</span>
+<button class="flex items-center justify-center hover:bg-primary/10 rounded-full size-4 transition-colors">
+<span class="material-symbols-outlined text-[14px] font-bold">close</span>
+</button>
+</div>
+<input class="flex-1 min-w-[100px] bg-transparent border-none p-0 focus:ring-0 text-sm font-medium placeholder:text-text-secondary/50 text-text-primary py-1.5 ml-1" placeholder="Add value..." type="text"/>
+</div>
+<p class="text-[11px] text-text-secondary font-medium ml-1">Example tags: Sincere, Direct, Technical, Empathetic</p>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-end ml-1">
+<label class="text-xs font-bold uppercase tracking-wider text-text-secondary">Voice Instructions</label>
+<span class="text-[10px] font-bold text-primary bg-primary-light px-2 py-0.5 rounded-md">Required</span>
+</div>
+<textarea class="w-full bg-surface-white border border-border-light rounded-2xl px-4 py-3.5 text-text-primary text-[15px] font-medium leading-relaxed focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all placeholder:text-gray-300 shadow-sm min-h-[140px] resize-none" placeholder="Describe exactly how the AI should sound. For example: 'Use short sentences, avoid jargon, and always be encouraging.'">Be precise and analytical. Use industry-standard terminology but explain complex concepts simply if asked. Maintain a professional distance but remain helpful.</textarea>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-end ml-1">
+<label class="text-xs font-bold uppercase tracking-wider text-text-secondary">Reference Text</label>
+<span class="text-[10px] text-text-secondary font-medium">Optional</span>
+</div>
+<div class="relative">
+<textarea class="w-full bg-surface-white border border-border-light rounded-2xl px-4 py-3.5 text-text-primary text-[15px] font-medium leading-relaxed focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all placeholder:text-gray-300 shadow-sm min-h-[120px] resize-none" placeholder="Paste examples of your own writing here for the AI to mimic..."></textarea>
+<div class="absolute right-3 bottom-3 text-text-secondary/40 pointer-events-none">
+<span class="material-symbols-outlined text-[20px]">content_paste</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 bg-surface-white rounded-t-3xl border-t border-border-light shadow-[0_-8px_30px_rgba(0,0,0,0.06)] z-20">
+<div class="px-6 py-6 flex flex-col gap-3">
+<button class="w-full h-12 bg-white border border-border-light hover:bg-gray-50 active:scale-[0.98] text-text-primary font-bold text-[15px] rounded-2xl transition-all duration-200 flex items-center justify-center gap-2 group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform filled">play_circle</span>
+<span>Preview Voice</span>
+</button>
+<button class="w-full h-14 bg-primary hover:bg-primary-dark active:scale-[0.98] text-white font-bold text-[16px] rounded-2xl shadow-lg shadow-primary/25 transition-all duration-200 flex items-center justify-center gap-2.5">
+<span>Save Persona</span>
+<span class="material-symbols-outlined text-xl font-bold">check</span>
+</button>
+</div>
+</div>
+</div>
+
+</body></html>

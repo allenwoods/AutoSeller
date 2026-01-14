@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AutoSeller - Product Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo-600 - Professional yet vibrant
+                        "primary-dark": "#4338ca",
+                        "background-light": "#F3F4F6", // Gray-100
+                        "background-dark": "#111827", // Gray-900
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#1F2937",
+                        "accent-green": "#10B981",
+                        "accent-red": "#EF4444",
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                        'xl': "1rem",
+                        '2xl': "1.5rem",
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                        'glow': '0 0 15px -3px rgba(79, 70, 229, 0.3)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>.hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-100 font-sans min-h-screen antialiased transition-colors duration-200">
+<div class="max-w-md mx-auto relative min-h-screen bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden pb-24">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 px-4 py-3 flex items-center justify-between">
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons-round text-gray-600 dark:text-gray-300">arrow_back</span>
+</button>
+<h1 class="font-display font-bold text-lg text-gray-900 dark:text-white tracking-wide">Product Insight</h1>
+<div class="flex space-x-2">
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons-round text-gray-600 dark:text-gray-300">search</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<img alt="User Profile" class="w-6 h-6 rounded-full border border-gray-300 dark:border-gray-600" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVhuKoC5zXaEwcDaHhw5qO31NXInSSMclos_LedVCmXP9G8aTNOvZHxW8zpNvH06g3CVio3eXcCUhrOhk-MeXTXLgzi3VD1QSbOf3tNu6GUVdxtvBVHi90yEi4BsvYCvmapknlESLOjoMyAj6MjjJkpsan7Dbb4B2Gz6mQTXwhnAwq4u064zc8DgIPYDM65q5L-VecEVCyjYVhOHDWFDxYNdyxxpMiDHZ5TkEV4GnyNjD2YSnxoyZCH8SKHU5AsludQ96Q8IUWcw"/>
+</button>
+</div>
+</header>
+<main class="p-4 space-y-6">
+<section class="bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-soft border border-gray-100 dark:border-gray-800 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-3 opacity-10 pointer-events-none group-hover:opacity-20 transition-opacity">
+<span class="material-icons-round text-6xl text-primary">inventory_2</span>
+</div>
+<div class="flex gap-4">
+<div class="w-24 h-24 bg-gray-200 dark:bg-gray-700 rounded-xl flex-shrink-0 overflow-hidden relative">
+<img alt="Nike Limited Edition Sneaker" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZVkoB1lHaJpJ6ZMk08LuSOpAQeYmXQBFcaiZT4Mf5fnRRBDl2CZmJau_wVJ8U3VNDsoNzfKCQWv3YiTy8QI8CcR8EJc7NN4pqiFp_82AiJVOzWG95BpFphccKwW-cbrZscF4aUotEsrOGRsiamV0ObEsWrMDmXZuoApLq2KOUSNvuqi45ZvAxx_x4OE0p8_rITlklS7_P02uVOiQQ0Vk4uvo1P3D3-z7_PdmU-OURWI0aBJyapyP7rQt7NGapHpMjzaQHk2hcnw"/>
+<div class="absolute top-1 left-1 bg-black/50 backdrop-blur-sm text-white text-[10px] px-1.5 py-0.5 rounded">Running</div>
+</div>
+<div class="flex-1">
+<h2 class="font-display font-bold text-xl mb-1 text-gray-900 dark:text-white leading-tight">Nike Air Zoom Pegasus</h2>
+<div class="flex items-baseline gap-2 mb-2">
+<span class="text-2xl font-bold text-primary">$120.00</span>
+<span class="text-sm text-gray-400 line-through dark:text-gray-500">$150.00</span>
+</div>
+<div class="flex items-center gap-3 text-xs font-medium">
+<span class="px-2 py-1 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 rounded-lg flex items-center gap-1">
+<span class="material-icons-round text-[14px]">trending_up</span> High Demand
+                            </span>
+<span class="text-gray-500 dark:text-gray-400">Stock: 45</span>
+</div>
+</div>
+</div>
+<p class="mt-4 text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Premium cushioning meets responsive design. Ideal for daily runners and marathon training.
+                </p>
+</section>
+<section>
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-display font-bold text-lg flex items-center gap-2">
+<span class="material-icons-round text-primary text-lg">auto_awesome</span>
+                        Vibe-Styled Scripts
+                    </h3>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-1 text-[10px] font-bold text-primary border border-primary/20 rounded-lg px-2 py-1 hover:bg-primary/5 transition-colors">
+<span class="material-icons-round text-[14px]">tune</span>
+    Customize Vibe
+</button>
+<button class="text-xs font-semibold text-primary hover:text-primary-dark uppercase tracking-wide">Generate New</button>
+</div>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-3 pb-2 -mx-4 px-4">
+<div class="min-w-[260px] bg-gradient-to-br from-orange-50 to-orange-100 dark:from-gray-800 dark:to-gray-800 border border-orange-200 dark:border-orange-900/50 rounded-xl p-4 shadow-sm relative">
+<div class="absolute top-3 right-3">
+<span class="material-icons-round text-orange-500 text-lg">bolt</span>
+</div>
+<h4 class="font-bold text-orange-900 dark:text-orange-100 mb-2 text-sm">Energetic Vibe</h4>
+<p class="text-sm text-gray-700 dark:text-gray-300 italic mb-3">
+                            "Listen, if you want to crush that PR this month, these aren't just shoes, they're jetpacks for your feet. Ready to fly?"
+                        </p>
+<div class="flex items-center justify-between mt-2">
+<span class="text-[10px] uppercase font-bold text-orange-400">High Energy</span>
+<button class="bg-white dark:bg-gray-700 p-1.5 rounded-full shadow-sm">
+<span class="material-icons-round text-sm text-gray-600 dark:text-gray-300">content_copy</span>
+</button>
+</div>
+</div>
+<div class="min-w-[260px] bg-gradient-to-br from-blue-50 to-blue-100 dark:from-gray-800 dark:to-gray-800 border border-blue-200 dark:border-blue-900/50 rounded-xl p-4 shadow-sm relative">
+<div class="absolute top-3 right-3">
+<span class="material-icons-round text-blue-500 text-lg">verified</span>
+</div>
+<h4 class="font-bold text-blue-900 dark:text-blue-100 mb-2 text-sm">Professional Vibe</h4>
+<p class="text-sm text-gray-700 dark:text-gray-300 italic mb-3">
+                            "Based on biomechanical data, the Zoom Pegasus offers superior arch support which directly correlates to reduced fatigue on long runs."
+                        </p>
+<div class="flex items-center justify-between mt-2">
+<span class="text-[10px] uppercase font-bold text-blue-400">Data Driven</span>
+<button class="bg-white dark:bg-gray-700 p-1.5 rounded-full shadow-sm">
+<span class="material-icons-round text-sm text-gray-600 dark:text-gray-300">content_copy</span>
+</button>
+</div>
+</div>
+<div class="min-w-[260px] bg-gradient-to-br from-purple-50 to-purple-100 dark:from-gray-800 dark:to-gray-800 border border-purple-200 dark:border-purple-900/50 rounded-xl p-4 shadow-sm relative">
+<div class="absolute top-3 right-3">
+<span class="material-icons-round text-purple-500 text-lg">emoji_emotions</span>
+</div>
+<h4 class="font-bold text-purple-900 dark:text-purple-100 mb-2 text-sm">Chill Vibe</h4>
+<p class="text-sm text-gray-700 dark:text-gray-300 italic mb-3">
+                            "Honestly, they just look cool. Plus, your knees will thank you later. Pretty solid choice for everyday wear."
+                        </p>
+<div class="flex items-center justify-between mt-2">
+<span class="text-[10px] uppercase font-bold text-purple-400">Friendly</span>
+<button class="bg-white dark:bg-gray-700 p-1.5 rounded-full shadow-sm">
+<span class="material-icons-round text-sm text-gray-600 dark:text-gray-300">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-card-light dark:bg-card-dark rounded-2xl p-5 shadow-soft border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-display font-bold text-lg">RAG Trigger Map</h3>
+<span class="bg-primary/10 text-primary text-xs font-bold px-2 py-1 rounded border border-primary/20">AI Active</span>
+</div>
+<div class="space-y-3">
+<div class="flex gap-3 group">
+<div class="w-1 bg-gray-200 dark:bg-gray-700 rounded-full group-hover:bg-red-500 transition-colors"></div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">If Customer Says:</span>
+<span class="text-[10px] bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded text-gray-500">Freq: High</span>
+</div>
+<div class="bg-red-50 dark:bg-red-900/10 text-red-800 dark:text-red-200 text-sm px-3 py-2 rounded-lg mb-2 font-medium border border-red-100 dark:border-red-900/30">
+                                "Too expensive" / "Budget"
+                            </div>
+<div class="relative pl-4 border-l-2 border-gray-200 dark:border-gray-700 ml-2">
+<span class="text-xs font-medium text-primary mb-1 block">Recommended Response:</span>
+<p class="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">
+                                    "I hear you. The durability means you're buying one pair instead of two cheap ones this year. It's actually <span class="font-bold text-primary">saving $40</span> in the long run."
+                                </p>
+</div>
+</div>
+</div>
+<hr class="border-gray-100 dark:border-gray-800"/>
+<div class="flex gap-3 group">
+<div class="w-1 bg-gray-200 dark:bg-gray-700 rounded-full group-hover:bg-green-500 transition-colors"></div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">If Customer Says:</span>
+<span class="text-[10px] bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded text-gray-500">Freq: Med</span>
+</div>
+<div class="bg-green-50 dark:bg-green-900/10 text-green-800 dark:text-green-200 text-sm px-3 py-2 rounded-lg mb-2 font-medium border border-green-100 dark:border-green-900/30">
+                                "Knee pain" / "Support"
+                            </div>
+<div class="relative pl-4 border-l-2 border-gray-200 dark:border-gray-700 ml-2">
+<span class="text-xs font-medium text-primary mb-1 block">Recommended Response:</span>
+<p class="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">
+                                    "This model specifically targets shock absorption. 90% of our customers with joint issues switched to this foam technology."
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-soft border border-gray-100 dark:border-gray-800 flex flex-col items-center justify-center">
+<h4 class="font-display font-bold text-sm text-gray-800 dark:text-gray-100 mb-4 w-full text-left">Sales Breakdown</h4>
+<div class="relative w-24 h-24 mb-2">
+<div class="w-full h-full rounded-full" style="background: conic-gradient(#4F46E5 0% 65%, #10B981 65% 85%, #F59E0B 85% 100%);"></div>
+<div class="absolute inset-0 m-auto w-12 h-12 bg-card-light dark:bg-card-dark rounded-full flex items-center justify-center">
+<span class="text-[10px] font-bold text-gray-500">Total</span>
+</div>
+</div>
+<div class="w-full space-y-1 mt-2">
+<div class="flex items-center justify-between text-[10px]">
+<div class="flex items-center gap-1"><div class="w-2 h-2 rounded-full bg-primary"></div><span>Direct</span></div>
+<span class="font-bold">65%</span>
+</div>
+<div class="flex items-center justify-between text-[10px]">
+<div class="flex items-center gap-1"><div class="w-2 h-2 rounded-full bg-accent-green"></div><span>Social</span></div>
+<span class="font-bold">20%</span>
+</div>
+<div class="flex items-center justify-between text-[10px]">
+<div class="flex items-center gap-1"><div class="w-2 h-2 rounded-full bg-yellow-500"></div><span>Ref</span></div>
+<span class="font-bold">15%</span>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-soft border border-gray-100 dark:border-gray-800 relative overflow-hidden">
+<h4 class="font-display font-bold text-sm text-gray-800 dark:text-gray-100 mb-2 z-10 relative">Top Regions</h4>
+<div class="w-full h-32 bg-blue-50 dark:bg-blue-900/20 rounded-lg relative overflow-hidden border border-blue-100 dark:border-blue-900/30 flex items-center justify-center">
+<svg class="w-full h-full text-blue-200 dark:text-blue-800/40" fill="currentColor" preserveAspectRatio="none" viewBox="0 0 100 50">
+<path d="M22,25 Q20,20 15,22 T10,25 Q12,30 15,35 Q20,40 25,35 T30,28 Q28,24 22,25 Z M45,15 Q40,10 35,12 T30,18 Q35,25 40,22 T45,15 Z M60,18 Q55,15 52,20 T55,28 Q60,30 65,25 T60,18 Z M80,20 Q75,18 72,22 T75,30 Q80,35 85,30 T80,20 Z" opacity="0.3"></path>
+<path d="M10,15 C5,15 2,20 5,25 C8,30 15,35 15,30 C15,25 20,20 15,15 C12,12 10,15 10,15 Z" fill="currentColor"></path> 
+<path d="M25,35 C22,40 25,45 30,42 C35,40 32,35 28,34 C26,33 25,35 25,35 Z" fill="currentColor"></path> 
+<path d="M45,15 C42,12 40,15 42,20 C45,25 50,22 48,18 C46,14 45,15 45,15 Z" fill="currentColor"></path> 
+<path d="M45,25 C42,28 45,35 50,32 C55,30 52,25 48,24 C46,23 45,25 45,25 Z" fill="currentColor"></path> 
+<path d="M60,15 C58,12 55,15 58,20 C62,25 75,20 70,15 C65,10 60,15 60,15 Z" fill="currentColor"></path> 
+<path d="M75,30 C72,32 75,38 80,35 C85,32 82,28 78,29 C76,29 75,30 75,30 Z" fill="currentColor"></path> 
+</svg>
+<div class="absolute inset-0">
+<div class="absolute top-[25%] left-[15%] flex flex-col items-center">
+<div class="w-2 h-2 bg-primary rounded-full animate-ping opacity-75 absolute"></div>
+<div class="w-1.5 h-1.5 bg-primary rounded-full relative shadow-sm ring-1 ring-white dark:ring-gray-900"></div>
+</div>
+<div class="absolute top-[30%] left-[45%] flex flex-col items-center">
+<div class="w-2 h-2 bg-accent-green rounded-full animate-ping opacity-75 absolute" style="animation-delay: 300ms"></div>
+<div class="w-1.5 h-1.5 bg-accent-green rounded-full relative shadow-sm ring-1 ring-white dark:ring-gray-900"></div>
+</div>
+</div>
+</div>
+<div class="mt-3 space-y-1">
+<div class="flex justify-between items-center text-[10px] text-gray-600 dark:text-gray-400 border-b border-gray-100 dark:border-gray-700 pb-1">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span>North America</span>
+</div>
+<span class="font-bold text-gray-900 dark:text-white">1,204</span>
+</div>
+<div class="flex justify-between items-center text-[10px] text-gray-600 dark:text-gray-400">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-accent-green"></div>
+<span>Europe</span>
+</div>
+<span class="font-bold text-gray-900 dark:text-white">856</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="absolute bottom-0 w-full bg-card-light/90 dark:bg-card-dark/90 backdrop-blur-lg border-t border-gray-200 dark:border-gray-800 pb-6 pt-3 px-6">
+<div class="flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-icons-round text-gray-400 group-hover:text-primary transition-colors text-2xl">home</span>
+<span class="text-[10px] font-medium text-gray-400 group-hover:text-primary transition-colors">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-icons-round text-gray-400 group-hover:text-primary transition-colors text-2xl">people</span>
+<span class="text-[10px] font-medium text-gray-400 group-hover:text-primary transition-colors">Customers</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="bg-primary/10 px-4 py-1 rounded-2xl flex flex-col items-center">
+<span class="material-icons-round text-primary text-2xl">inventory_2</span>
+</div>
+<span class="text-[10px] font-bold text-primary">Products</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-icons-round text-gray-400 group-hover:text-primary transition-colors text-2xl">lightbulb</span>
+<span class="text-[10px] font-medium text-gray-400 group-hover:text-primary transition-colors">Strategies</span>
+</a>
+</div>
+</nav>
+<button class="fixed bottom-24 right-6 bg-primary hover:bg-primary-dark text-white rounded-full p-4 shadow-lg shadow-indigo-500/40 transition-all active:scale-95 z-40 flex items-center justify-center">
+<span class="material-icons-round">smart_toy</span>
+</button>
+</div>
+</body></html>

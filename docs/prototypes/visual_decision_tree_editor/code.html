@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AutoSeller Strategy Editor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#3B82F6", // Reliable Blue for business/sales tools
+                        "background-light": "#F3F4F6", // Soft gray background for light mode
+                        "background-dark": "#111827", // Deep charcoal for dark mode
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1F2937",
+                        "border-light": "#E5E7EB",
+                        "border-dark": "#374151",
+                        "node-opening": "#10B981", // Green
+                        "node-question": "#F59E0B", // Amber
+                        "node-script": "#3B82F6", // Blue
+                        "node-closing": "#EF4444", // Red
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>.connector {
+            position: absolute;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .connector path {
+            fill: none;
+            stroke-width: 2;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100 h-screen w-screen overflow-hidden flex flex-col transition-colors duration-200">
+<header class="h-14 bg-surface-light dark:bg-surface-dark border-b border-border-light dark:border-border-dark flex items-center justify-between px-4 shrink-0 z-20 shadow-sm">
+<div class="flex items-center space-x-3">
+<button class="p-1 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-500 dark:text-gray-400">
+<span class="material-icons-outlined text-xl">arrow_back</span>
+</button>
+<h1 class="font-semibold text-sm sm:text-base truncate max-w-[120px] sm:max-w-none">Cold Call Strategy V2</h1>
+</div>
+<div class="flex items-center space-x-2 sm:space-x-4">
+<button class="p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-500 dark:text-gray-400" title="Undo">
+<span class="material-icons-outlined text-xl">undo</span>
+</button>
+<button class="flex items-center space-x-1 px-3 py-1.5 rounded-md bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 text-sm font-medium hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors">
+<span class="material-icons-outlined text-lg">play_arrow</span>
+<span class="hidden sm:inline">Simulate</span>
+</button>
+<button class="px-4 py-1.5 rounded-md bg-primary text-white text-sm font-medium shadow-sm hover:opacity-90 transition-opacity">
+                Save
+            </button>
+</div>
+</header>
+<main class="flex-1 flex overflow-hidden relative">
+<aside class="w-16 sm:w-20 bg-surface-light dark:bg-surface-dark border-r border-border-light dark:border-border-dark flex flex-col items-center py-4 space-y-6 z-10 shrink-0">
+<div class="group relative flex flex-col items-center cursor-grab active:cursor-grabbing">
+<div class="w-10 h-10 rounded-lg bg-green-100 dark:bg-green-900/30 border-2 border-green-500 flex items-center justify-center mb-1 shadow-sm hover:scale-105 transition-transform">
+<span class="material-icons-outlined text-green-600 dark:text-green-400 text-xl">flag</span>
+</div>
+<span class="text-[10px] text-gray-500 dark:text-gray-400 font-medium">Opening</span>
+</div>
+<div class="group relative flex flex-col items-center cursor-grab active:cursor-grabbing">
+<div class="w-10 h-10 rounded-lg bg-amber-100 dark:bg-amber-900/30 border-2 border-amber-500 flex items-center justify-center mb-1 shadow-sm hover:scale-105 transition-transform">
+<span class="material-icons-outlined text-amber-600 dark:text-amber-400 text-xl">help_outline</span>
+</div>
+<span class="text-[10px] text-gray-500 dark:text-gray-400 font-medium">Question</span>
+</div>
+<div class="group relative flex flex-col items-center cursor-grab active:cursor-grabbing">
+<div class="w-10 h-10 rounded-lg bg-blue-100 dark:bg-blue-900/30 border-2 border-blue-500 flex items-center justify-center mb-1 shadow-sm hover:scale-105 transition-transform">
+<span class="material-icons-outlined text-blue-600 dark:text-blue-400 text-xl">description</span>
+</div>
+<span class="text-[10px] text-gray-500 dark:text-gray-400 font-medium">Script</span>
+</div>
+<div class="group relative flex flex-col items-center cursor-grab active:cursor-grabbing">
+<div class="w-10 h-10 rounded-lg bg-red-100 dark:bg-red-900/30 border-2 border-red-500 flex items-center justify-center mb-1 shadow-sm hover:scale-105 transition-transform">
+<span class="material-icons-outlined text-red-600 dark:text-red-400 text-xl">check_circle</span>
+</div>
+<span class="text-[10px] text-gray-500 dark:text-gray-400 font-medium">Closing</span>
+</div>
+</aside>
+<section class="flex-1 relative bg-gray-50 dark:bg-gray-900 overflow-auto no-scrollbar cursor-move" style="background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 20px 20px;">
+<div class="dark:hidden absolute inset-0 pointer-events-none" style="background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 20px 20px; opacity: 0.5;"></div>
+<div class="hidden dark:block absolute inset-0 pointer-events-none" style="background-image: radial-gradient(#374151 1px, transparent 1px); background-size: 20px 20px; opacity: 0.5;"></div>
+<div class="relative w-[1500px] h-[1500px] p-20 transform scale-100 origin-top-left">
+<svg class="connector w-full h-full inset-0">
+<path class="stroke-gray-300 dark:stroke-gray-600" d="M 320 180 C 320 230, 320 230, 320 280" fill="none" marker-end="url(#arrowhead)"></path>
+<path class="stroke-gray-300 dark:stroke-gray-600" d="M 320 360 C 320 390, 180 390, 180 440" fill="none" marker-end="url(#arrowhead)"></path>
+<path class="stroke-gray-300 dark:stroke-gray-600" d="M 320 360 C 320 390, 460 390, 460 440" fill="none" marker-end="url(#arrowhead)"></path>
+<defs>
+<marker id="arrowhead" markerHeight="7" markerWidth="10" orient="auto" refX="9" refY="3.5">
+<polygon class="fill-gray-300 dark:fill-gray-600" points="0 0, 10 3.5, 0 7"></polygon>
+</marker>
+</defs>
+</svg>
+<div class="absolute left-[220px] top-[100px] w-[200px] bg-surface-light dark:bg-surface-dark border-2 border-green-500 rounded-xl shadow-lg p-3 z-10 hover:shadow-xl transition-shadow cursor-pointer group">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold text-green-600 dark:text-green-400 uppercase tracking-wider">Opening</span>
+<span class="material-icons-outlined text-gray-400 text-sm group-hover:text-gray-600 dark:group-hover:text-gray-200">more_horiz</span>
+</div>
+<p class="text-sm text-gray-700 dark:text-gray-200 line-clamp-2 leading-snug">"Hi [Name], this is Alex from AutoSeller. Do you have 2 minutes?"</p>
+</div>
+<div class="absolute left-[220px] top-[280px] w-[200px] bg-surface-light dark:bg-surface-dark border-2 border-primary rounded-xl shadow-lg ring-4 ring-primary/20 p-3 z-20 cursor-pointer">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Question</span>
+<span class="material-icons-outlined text-gray-400 text-sm">more_horiz</span>
+</div>
+<p class="text-sm text-gray-700 dark:text-gray-200 line-clamp-2 leading-snug">Are they currently using a CRM?</p>
+<div class="mt-2 flex space-x-2">
+<span class="px-2 py-0.5 bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-300 text-[10px] rounded-full font-medium">Yes</span>
+<span class="px-2 py-0.5 bg-red-100 dark:bg-red-900/40 text-red-700 dark:text-red-300 text-[10px] rounded-full font-medium">No</span>
+</div>
+</div>
+<div class="absolute left-[80px] top-[440px] w-[200px] bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl shadow-md p-3 z-10 hover:border-blue-400 transition-colors cursor-pointer opacity-70 hover:opacity-100">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold text-blue-500 dark:text-blue-400 uppercase tracking-wider">Pitch A</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 leading-snug">Pitch the integration features and time-saving...</p>
+</div>
+<div class="absolute left-[360px] top-[440px] w-[200px] bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl shadow-md p-3 z-10 hover:border-blue-400 transition-colors cursor-pointer opacity-70 hover:opacity-100">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold text-blue-500 dark:text-blue-400 uppercase tracking-wider">Pitch B</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 leading-snug">Focus on organization and manual entry pain...</p>
+</div>
+</div>
+<div class="fixed bottom-6 right-80 hidden md:flex flex-col space-y-2 z-20">
+<button class="w-8 h-8 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-md shadow-sm flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">
+<span class="material-icons-outlined text-lg">add</span>
+</button>
+<button class="w-8 h-8 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-md shadow-sm flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">
+<span class="material-icons-outlined text-lg">remove</span>
+</button>
+<button class="w-8 h-8 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-md shadow-sm flex items-center justify-center text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">
+<span class="material-icons-outlined text-lg">center_focus_strong</span>
+</button>
+</div>
+</section>
+<aside class="w-80 bg-surface-light dark:bg-surface-dark border-l border-border-light dark:border-border-dark flex flex-col z-20 shadow-xl overflow-y-auto">
+<div class="px-5 py-4 border-b border-border-light dark:border-border-dark flex items-center justify-between">
+<h2 class="font-semibold text-gray-900 dark:text-gray-100">Node Properties</h2>
+<button class="text-gray-400 hover:text-red-500 transition-colors">
+<span class="material-icons-outlined text-lg">delete</span>
+</button>
+</div>
+<div class="p-5 space-y-6">
+<div>
+<label class="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-2">Node Type</label>
+<div class="relative">
+<select class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100 text-sm rounded-lg focus:ring-primary focus:border-primary block p-2.5 appearance-none">
+<option>Question</option>
+<option>Script</option>
+<option>Closing</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-500">
+<span class="material-icons-outlined text-lg">expand_more</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-2">Script / Text</label>
+<textarea class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100 text-sm rounded-lg focus:ring-primary focus:border-primary block p-3 min-h-[100px]" placeholder="Enter what the agent should say...">Are they currently using a CRM?</textarea>
+<p class="mt-1 text-xs text-gray-400">Use {{Name}} for dynamic variables.</p>
+</div>
+<div>
+<label class="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-2">AI Vibe &amp; Tone</label>
+<div class="grid grid-cols-2 gap-2">
+<div class="group relative flex items-center justify-between px-3 py-2 rounded-md border border-primary bg-primary/10 text-primary dark:text-blue-400 dark:border-blue-400 dark:bg-blue-900/30 cursor-pointer transition-colors">
+<span class="text-xs font-medium truncate">Professional</span>
+<button class="p-1 -mr-1 rounded hover:bg-primary/20 dark:hover:bg-blue-800/50 text-primary/70 hover:text-primary dark:text-blue-400/70 dark:hover:text-blue-300 transition-colors" title="Edit Persona">
+<span class="material-icons-outlined text-[14px]">edit</span>
+</button>
+</div>
+<div class="group relative flex items-center justify-between px-3 py-2 rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600 hover:bg-gray-50 dark:hover:bg-gray-700 cursor-pointer transition-colors">
+<span class="text-xs font-medium truncate">Friendly</span>
+<button class="p-1 -mr-1 rounded hover:bg-gray-200 dark:hover:bg-gray-600 text-gray-400 hover:text-gray-600 dark:text-gray-500 dark:hover:text-gray-300 transition-colors" title="Edit Persona">
+<span class="material-icons-outlined text-[14px]">edit</span>
+</button>
+</div>
+<div class="group relative flex items-center justify-between px-3 py-2 rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600 hover:bg-gray-50 dark:hover:bg-gray-700 cursor-pointer transition-colors">
+<span class="text-xs font-medium truncate">Urgent</span>
+<button class="p-1 -mr-1 rounded hover:bg-gray-200 dark:hover:bg-gray-600 text-gray-400 hover:text-gray-600 dark:text-gray-500 dark:hover:text-gray-300 transition-colors" title="Edit Persona">
+<span class="material-icons-outlined text-[14px]">edit</span>
+</button>
+</div>
+<div class="group relative flex items-center justify-between px-3 py-2 rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600 hover:bg-gray-50 dark:hover:bg-gray-700 cursor-pointer transition-colors">
+<span class="text-xs font-medium truncate">Empathetic</span>
+<button class="p-1 -mr-1 rounded hover:bg-gray-200 dark:hover:bg-gray-600 text-gray-400 hover:text-gray-600 dark:text-gray-500 dark:hover:text-gray-300 transition-colors" title="Edit Persona">
+<span class="material-icons-outlined text-[14px]">edit</span>
+</button>
+</div>
+<button class="col-span-2 flex items-center justify-center space-x-1 px-3 py-2 rounded-md border border-dashed border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 hover:text-primary dark:hover:text-blue-400 hover:border-primary dark:hover:border-blue-400 transition-all group">
+<span class="material-icons-outlined text-[16px] group-hover:scale-110 transition-transform">add_circle_outline</span>
+<span class="text-xs font-medium">Add Persona</span>
+</button>
+</div>
+</div>
+<div>
+<label class="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-2">Response Triggers</label>
+<div class="space-y-3">
+<div class="bg-gray-50 dark:bg-gray-800/50 rounded-lg p-3 border border-border-light dark:border-border-dark">
+<div class="flex items-center justify-between mb-2">
+<span class="text-sm font-medium text-gray-700 dark:text-gray-200">Condition A</span>
+<span class="material-icons-outlined text-gray-400 text-xs cursor-pointer hover:text-red-500">close</span>
+</div>
+<input class="w-full bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 text-xs rounded px-2 py-1.5 focus:ring-primary focus:border-primary mb-2" type="text" value="Customer says 'Yes'"/>
+<div class="flex items-center space-x-2">
+<span class="material-icons-outlined text-gray-400 text-sm rotate-90">subdirectory_arrow_right</span>
+<span class="text-xs text-blue-500 dark:text-blue-400">Go to: Pitch A</span>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-gray-800/50 rounded-lg p-3 border border-border-light dark:border-border-dark">
+<div class="flex items-center justify-between mb-2">
+<span class="text-sm font-medium text-gray-700 dark:text-gray-200">Condition B</span>
+<span class="material-icons-outlined text-gray-400 text-xs cursor-pointer hover:text-red-500">close</span>
+</div>
+<input class="w-full bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 text-xs rounded px-2 py-1.5 focus:ring-primary focus:border-primary mb-2" type="text" value="Customer says 'No'"/>
+<div class="flex items-center space-x-2">
+<span class="material-icons-outlined text-gray-400 text-sm rotate-90">subdirectory_arrow_right</span>
+<span class="text-xs text-blue-500 dark:text-blue-400">Go to: Pitch B</span>
+</div>
+</div>
+<button class="w-full py-2 flex items-center justify-center space-x-1 border border-dashed border-gray-300 dark:border-gray-600 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons-outlined text-sm">add</span>
+<span class="text-xs font-medium">Add Trigger</span>
+</button>
+</div>
+</div>
+<div class="pt-4 border-t border-border-light dark:border-border-dark">
+<label class="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-3">Node Analytics</label>
+<div class="flex items-center justify-between text-sm mb-1">
+<span class="text-gray-600 dark:text-gray-400">Drop-off rate</span>
+<span class="font-bold text-red-500">12%</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-1.5 mb-4">
+<div class="bg-red-500 h-1.5 rounded-full" style="width: 12%"></div>
+</div>
+<div class="flex items-center justify-between text-sm mb-1">
+<span class="text-gray-600 dark:text-gray-400">Avg. Duration</span>
+<span class="font-bold text-gray-900 dark:text-gray-100">4.2s</span>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<div class="fixed bottom-6 left-24 hidden md:block z-30">
+<div class="bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-full px-4 py-2 shadow-lg flex items-center space-x-2 text-sm text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 cursor-pointer transition-colors">
+<span class="material-icons-outlined text-amber-500">lightbulb</span>
+<span>Tip: Try adding a 'Pause' node for better pacing.</span>
+<span class="material-icons-outlined text-gray-400 text-xs">close</span>
+</div>
+</div>
+</body></html>

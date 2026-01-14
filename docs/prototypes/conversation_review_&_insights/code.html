@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Conversation Review &amp; Insights</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for clean horizontal scrolling */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-white overflow-x-hidden">
+<div class="relative flex min-h-screen flex-col w-full max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-xl overflow-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light dark:bg-background-dark p-4 justify-between border-b border-[#e5e7eb] dark:border-[#293038]">
+<div class="text-[#111418] dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</div>
+<div class="flex flex-col items-center">
+<h2 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Call Review</h2>
+<p class="text-[#637588] dark:text-[#93adc8] text-xs font-medium">Today, 10:23 AM</p>
+</div>
+<div class="text-[#111418] dark:text-white flex size-12 shrink-0 items-center justify-center cursor-pointer hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">more_horiz</span>
+</div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto pb-32">
+<!-- Profile / Context Header -->
+<div class="flex p-4 items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-16 w-16 shadow-inner" data-alt="Profile picture of John Doe, a middle-aged man with glasses" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDI3Zm94UeTZaVaLG6pxzC_jZo-_bY7-daoT8-E7FYuRpG9uO7c8OKv2xEF6CWqT7vYbb9W3QFkMxnBPyTiUaNVNjEiRPkfHW3-xjazmhfDWZl3AUlTDg7WII5Lw4encW4kqjUCaEE0PbBbbKPT53Bq_PxtLLna2ZJQzBYPnbj2kJIzLcUnsNujWoeaUtOtgZcCrcmuEx1H9of0pou1nLjJAvnorDDyZ4U0jZHHePylpRtENdy5ZARKY9R7jmxs8E-RiqCaJ7qZgw");'></div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-[#111418] dark:text-white text-xl font-bold leading-tight">Call with John Doe</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-primary/20 text-primary text-xs font-bold px-2 py-0.5 rounded-full">Sales Demo</span>
+<p class="text-[#637588] dark:text-[#92adc9] text-sm font-normal">14:02 min</p>
+</div>
+</div>
+</div>
+<!-- Stats / Scorecard -->
+<div class="flex gap-3 px-4 overflow-x-auto no-scrollbar pb-2">
+<!-- Card 1 -->
+<div class="flex min-w-[140px] flex-1 flex-col gap-3 rounded-xl p-4 bg-white dark:bg-[#1a2633] border border-[#e5e7eb] dark:border-transparent shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-[#637588] dark:text-[#92adc9] text-xs font-bold uppercase tracking-wider">Script</p>
+<span class="material-symbols-outlined text-amber-500 text-lg">warning</span>
+</div>
+<div>
+<p class="text-[#111418] dark:text-white text-2xl font-bold leading-none">52%</p>
+<p class="text-amber-500 text-xs font-medium mt-1">Adherence</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex min-w-[140px] flex-1 flex-col gap-3 rounded-xl p-4 bg-white dark:bg-[#1a2633] border border-[#e5e7eb] dark:border-transparent shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-[#637588] dark:text-[#92adc9] text-xs font-bold uppercase tracking-wider">Vibe</p>
+<span class="material-symbols-outlined text-orange-500 text-lg">mood_bad</span>
+</div>
+<div>
+<p class="text-[#111418] dark:text-white text-2xl font-bold leading-none">38%</p>
+<p class="text-orange-500 text-xs font-medium mt-1">Consistency</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex min-w-[140px] flex-1 flex-col gap-3 rounded-xl p-4 bg-white dark:bg-[#1a2633] border border-[#e5e7eb] dark:border-transparent shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-[#637588] dark:text-[#92adc9] text-xs font-bold uppercase tracking-wider">Emotion</p>
+<span class="material-symbols-outlined text-red-500 text-lg">trending_down</span>
+</div>
+<div>
+<p class="text-[#111418] dark:text-white text-2xl font-bold leading-none">25%</p>
+<p class="text-red-500 text-xs font-medium mt-1">Flow</p>
+</div>
+</div>
+</div>
+<!-- Charts Section -->
+<div class="px-4 py-6">
+<div class="flex flex-col gap-2 bg-white dark:bg-[#1a2633] rounded-xl p-4 shadow-sm border border-[#e5e7eb] dark:border-transparent">
+<div class="flex justify-between items-center mb-2">
+<p class="text-[#111418] dark:text-white text-base font-bold leading-normal">Emotion Flow Curve</p>
+<div class="flex items-center gap-1 bg-red-500/10 px-2 py-1 rounded text-red-600 dark:text-red-400">
+<span class="material-symbols-outlined text-[16px]">priority_high</span>
+<span class="text-xs font-bold">Negative Trend</span>
+</div>
+</div>
+<div class="relative w-full h-[160px] mt-2">
+<!-- Custom Chart SVG -->
+<svg class="w-full h-full overflow-visible" fill="none" preserveaspectratio="none" viewbox="0 0 400 150" xmlns="http://www.w3.org/2000/svg">
+<!-- Grid lines -->
+<line stroke="#334155" stroke-dasharray="4 4" stroke-opacity="0.2" x1="0" x2="400" y1="37.5" y2="37.5"></line>
+<line stroke="#334155" stroke-dasharray="4 4" stroke-opacity="0.2" x1="0" x2="400" y1="75" y2="75"></line>
+<line stroke="#334155" stroke-dasharray="4 4" stroke-opacity="0.2" x1="0" x2="400" y1="112.5" y2="112.5"></line>
+<!-- Gradient Area -->
+<path d="M0 60 C50 50, 80 40, 120 70 C160 100, 180 130, 220 135 C260 140, 300 100, 350 80 L400 70 V150 H0 Z" fill="url(#chartGradient)" opacity="0.4"></path>
+<!-- Main Line -->
+<path d="M0 60 C50 50, 80 40, 120 70 C160 100, 180 130, 220 135 C260 140, 300 100, 350 80 L400 70" stroke="#137fec" stroke-linecap="round" stroke-width="3"></path>
+<!-- Dark Moment Point -->
+<circle cx="220" cy="135" fill="#EF4444" r="5" stroke="#1a2633" stroke-width="2"></circle>
+<!-- Gradients -->
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="chartGradient" x1="200" x2="200" y1="0" y2="150">
+<stop stop-color="#137fec" stop-opacity="0.5"></stop>
+<stop offset="1" stop-color="#137fec" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<!-- Dark Moment Label positioned absolutely -->
+<div class="absolute top-[85%] left-[55%] -translate-x-1/2 bg-red-600 text-white text-[10px] px-2 py-0.5 rounded shadow-lg font-bold whitespace-nowrap">
+                            04:12 Alert
+                        </div>
+</div>
+<div class="flex justify-between mt-4 px-2">
+<p class="text-[#637588] dark:text-[#92adc9] text-xs font-bold uppercase tracking-wider">Opening</p>
+<p class="text-[#637588] dark:text-[#92adc9] text-xs font-bold uppercase tracking-wider">Mid-Call</p>
+<p class="text-[#637588] dark:text-[#92adc9] text-xs font-bold uppercase tracking-wider">Closing</p>
+</div>
+</div>
+</div>
+<!-- Critical Alert Section -->
+<div class="px-4 pb-2">
+<h3 class="text-[#111418] dark:text-white text-lg font-bold leading-tight pb-3">Critical Alert</h3>
+<div class="bg-red-50 dark:bg-red-500/10 border border-red-200 dark:border-red-500/30 rounded-xl p-4 flex gap-4 items-start">
+<div class="bg-red-100 dark:bg-red-500/20 rounded-full p-2 text-red-600 dark:text-red-400 shrink-0">
+<span class="material-symbols-outlined">report_problem</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<p class="text-red-800 dark:text-red-200 text-xs font-bold uppercase tracking-wide">Dark Moment • 04:12</p>
+</div>
+<p class="text-[#111418] dark:text-white font-medium text-lg">"Don't waste my time"</p>
+<p class="text-[#637588] dark:text-[#92adc9] text-sm mt-1">Customer expressed high frustration signals indicating loss of trust.</p>
+</div>
+</div>
+</div>
+<!-- AI Suggestions -->
+<div class="px-4 py-4 flex flex-col gap-4">
+<div class="flex justify-between items-end">
+<h3 class="text-[#111418] dark:text-white text-lg font-bold leading-tight">AI Agent Suggestions</h3>
+<span class="text-primary text-sm font-bold">2 Actions</span>
+</div>
+<!-- Suggestion 1 -->
+<div class="bg-white dark:bg-[#1a2633] rounded-xl p-4 shadow-sm flex gap-4 items-center border border-[#e5e7eb] dark:border-transparent">
+<div class="bg-primary/10 text-primary p-3 rounded-full shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined">sync_alt</span>
+</div>
+<div class="flex-1">
+<p class="text-[#111418] dark:text-white text-sm font-bold">Switch to Strategy Beta</p>
+<p class="text-[#637588] dark:text-[#92adc9] text-xs mt-0.5">Recommended for impatient leads to increase closing probability.</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-[#637588] dark:text-[#92adc9]">chevron_right</span>
+</div>
+</div>
+<!-- Suggestion 2 -->
+<div class="bg-white dark:bg-[#1a2633] rounded-xl p-4 shadow-sm flex gap-4 items-center border border-[#e5e7eb] dark:border-transparent">
+<div class="bg-primary/10 text-primary p-3 rounded-full shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined">speed</span>
+</div>
+<div class="flex-1">
+<p class="text-[#111418] dark:text-white text-sm font-bold">Reduce Speech Rate</p>
+<p class="text-[#637588] dark:text-[#92adc9] text-xs mt-0.5">Detected 200wpm. Target 140wpm for better clarity.</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-[#637588] dark:text-[#92adc9]">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Footer -->
+<div class="absolute bottom-0 w-full bg-white dark:bg-[#111a22] border-t border-[#e5e7eb] dark:border-[#293038] p-4 pb-8 flex flex-col gap-3 shadow-[0_-10px_40px_-15px_rgba(0,0,0,0.3)]">
+<button class="flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-6 py-4 text-white font-bold text-base shadow-lg shadow-blue-500/30 hover:bg-blue-600 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">auto_fix_high</span>
+                Apply to Strategy
+            </button>
+<div class="flex w-full gap-3">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#f0f2f4] dark:bg-[#233648] px-4 py-3 text-[#111418] dark:text-white font-bold text-sm hover:bg-gray-200 dark:hover:bg-[#2f465d] transition-colors">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+                    Replay
+                </button>
+<button class="flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#f0f2f4] dark:bg-[#233648] px-4 py-3 text-[#111418] dark:text-white font-bold text-sm hover:bg-gray-200 dark:hover:bg-[#2f465d] transition-colors">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+                    Share
+                </button>
+</div>
+</div>
+</div>
+</body></html>

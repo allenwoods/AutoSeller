@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AutoSeller - Customer Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#4F46E5", // Indigo-600 - Professional and Trustworthy
+              secondary: "#10B981", // Emerald-500 - Success/Good
+              danger: "#EF4444", // Red-500 - Alert/Bad
+              "background-light": "#F3F4F6", // Gray-100
+              "background-dark": "#111827", // Gray-900
+              "surface-light": "#FFFFFF",
+              "surface-dark": "#1F2937", // Gray-800
+              "text-light": "#1F2937",
+              "text-dark": "#F9FAFB",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem", // 12px
+              lg: "1rem", // 16px
+              xl: "1.5rem", // 24px
+            },
+          },
+        },
+      };
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-sans text-text-light dark:text-text-dark antialiased transition-colors duration-200">
+<div class="max-w-md mx-auto min-h-screen relative pb-24 bg-background-light dark:bg-background-dark">
+<header class="sticky top-0 z-20 bg-surface-light/90 dark:bg-surface-dark/90 backdrop-blur-md px-4 py-3 border-b border-gray-200 dark:border-gray-700 shadow-sm flex items-center justify-between gap-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-600 dark:text-gray-300 transition-colors">
+<span class="material-icons-round text-2xl">menu</span>
+</button>
+<div class="flex-1 relative">
+<span class="absolute inset-y-0 left-3 flex items-center text-gray-400">
+<span class="material-icons-round text-xl">search</span>
+</span>
+<input class="w-full py-2 pl-10 pr-4 bg-gray-100 dark:bg-gray-800 border-none rounded-full text-sm focus:ring-2 focus:ring-primary/50 text-gray-800 dark:text-gray-100 placeholder-gray-400" placeholder="Search customer..." type="text"/>
+</div>
+<button class="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden flex-shrink-0 border-2 border-white dark:border-gray-600">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBURjEg0WJfrA6284UVTdDy1c91XE4fNX1j_bE12kAo_9cIZoXJiAFyp2Y2P6tPDXhGjOkemGQ3ho9X9qv8z3U2iNLSxkY1fbY5lwGlmG7CTLrGvyhBIix2o0r5FE1l7NyrYFoLKBuW5dmbjswmy90hpUJppvXRIApJUB_egkIXtw0dwAGWWrQ8hw81QqpKyneiqHoFnOcgPMzWYCH3osbDX2S7Mj92Nr1hnstV2pVp4N3Sffq_v_sxIXa-YkApcXBOG2MnLTZqLQ"/>
+</button>
+</header>
+<main class="px-5 pt-6 space-y-6">
+<section class="bg-surface-light dark:bg-surface-dark rounded-xl p-5 shadow-sm border border-gray-100 dark:border-gray-700 relative overflow-hidden">
+<div class="absolute top-0 right-0 -mr-16 -mt-16 w-48 h-48 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex flex-col items-center text-center relative z-10">
+<div class="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-primary to-purple-400 mb-3 shadow-lg">
+<div class="w-full h-full rounded-full bg-surface-light dark:bg-surface-dark p-1">
+<img alt="Customer Portrait" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdfxQa5xGoZxGZcgVtWMtMeIaLoMuRRJ1gRZPdUghKjnKV0KRoCt8Lbl7g71OstvmI7BtS2uAFqe2zZgh8jLrcIgIowOShrwRfaLL-Pe3Xz8xGEtRoxOqhVrcO7YXVk8WBLeXr6cNmUL6_tWDt3XxdQ4ZajbTjNdDX1ajCxxa00fZxSrQ78OPTjG9T1t9BDxDDvRuXSnHsdM_fiVL7gxcuokSUSZpYImCuMBL34bMKxYZOeoBLHEQrHl7WigbdHMOLmdBZJw-Q4Q"/>
+</div>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">James Anderson</h1>
+<p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Tech Entrepreneur • San Francisco</p>
+<div class="w-full bg-gray-100 dark:bg-gray-800 rounded-lg p-3 border border-gray-200 dark:border-gray-700">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wide">Relationship Temp</span>
+<div class="flex items-center text-secondary text-sm font-bold">
+                                85% <span class="material-icons-round text-base ml-0.5">trending_up</span>
+</div>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5 overflow-hidden">
+<div class="bg-gradient-to-r from-blue-400 to-primary h-2.5 rounded-full" style="width: 85%"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-indigo-50 dark:bg-indigo-900/20 rounded-xl p-4 border border-indigo-100 dark:border-indigo-800/50">
+<div class="flex items-start gap-3">
+<span class="material-icons-round text-primary text-xl mt-0.5">psychology</span>
+<div>
+<h3 class="text-sm font-bold text-indigo-900 dark:text-indigo-100 mb-1">Vibe Summary</h3>
+<p class="text-xs text-indigo-800 dark:text-indigo-200 leading-relaxed">
+                            Loves ROI data and concrete metrics. Avoid small talk about sports. Prefer direct, concise communication style.
+                        </p>
+</div>
+</div>
+</section>
+<section>
+<div class="flex justify-between items-end mb-3">
+<h2 class="text-lg font-bold text-gray-900 dark:text-white">Available Items</h2>
+<div class="flex gap-2 text-gray-400">
+<button class="p-1 hover:text-primary transition-colors"><span class="material-icons-round text-lg">sort</span></button>
+<button class="p-1 hover:text-primary transition-colors"><span class="material-icons-round text-lg">filter_list</span></button>
+</div>
+</div>
+<div class="flex overflow-x-auto space-x-4 pb-4 -mx-5 px-5 no-scrollbar snap-x snap-mandatory">
+<div class="snap-center shrink-0 w-40 bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 overflow-hidden group">
+<div class="h-24 bg-gray-200 dark:bg-gray-700 relative">
+<img alt="Product 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsye7-bLsYSea7GuVgB0ZhRnX6spA1dsk8ULojcBX2v_4AN6pLQLRKz-3v0r-rT_wpmT9lZpdPTeQsFsgiotpqpXXw8W6-kQFnPJ2s3z87117PYHVN2gP1tjoSQQ_04pE2oFkhQuugbmunYoNfBz1emm9qe3Fj0VFkYWMg0Jc3ed_jVEFvFhlp4eZsLRqlHuWnLHs5h1VHHLWHD7kU8QENqfdhgc6uNC58SJfKKgHe7L_QM8ZaDwzKPoHaN8r1C6sdld8n6JjbvA"/>
+<div class="absolute top-2 right-2 bg-secondary text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">98% Match</div>
+</div>
+<div class="p-3">
+<h3 class="text-sm font-semibold text-gray-900 dark:text-white truncate">Smart Watch X</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">$299.00</p>
+<button class="mt-2 w-full py-1.5 text-xs font-medium text-primary bg-indigo-50 dark:bg-indigo-900/30 rounded hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors">Recommend</button>
+</div>
+</div>
+<div class="snap-center shrink-0 w-40 bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 overflow-hidden group">
+<div class="h-24 bg-gray-200 dark:bg-gray-700 relative">
+<img alt="Product 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADLjdRq_REi9-0er8PUKx_p8ktsFK11wkgvGLmQ5nOlabWrLM6h1LV2eEUmCJttJpECnz1bjxwIcA3BZvI9rLq1OdESSV5iatBeHP_g1zsQO2ZEXz_ePbukyt-EClmxFyvVvpGzC0e0ob6rYd6_K1d9MJvD9Jac08YDkm4cK53witDlqVKZ97SaH_5yeVgj1sbJZEMgAbUy3hh9Dh8GALoZk0_K0w4nrLhFqYxovAaefBSkvsE7IpA37QkBiExkDfiAAmZd2oWzg"/>
+<div class="absolute top-2 right-2 bg-secondary text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">85% Match</div>
+</div>
+<div class="p-3">
+<h3 class="text-sm font-semibold text-gray-900 dark:text-white truncate">Noise Canceling Headset</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">$159.00</p>
+<button class="mt-2 w-full py-1.5 text-xs font-medium text-primary bg-indigo-50 dark:bg-indigo-900/30 rounded hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors">Recommend</button>
+</div>
+</div>
+<div class="snap-center shrink-0 w-40 bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 overflow-hidden group">
+<div class="h-24 bg-gray-200 dark:bg-gray-700 relative">
+<img alt="Product 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWWJ9T0SDXm5vYxvnflh15C58Lb9ziq9lnLNU6mkp3nw3HumoQ_MB6r4X7QcB_1OZw4mUvf-S8LhJ2S4adYavfxNcWq6vmxtPtnxNT5ddPoi9j0ZGs-8Tagyl2P3QEjCqiQT6VIjX-Rx0tFp_drS2sgm5RAArHHKMZg56Je4PrHpFfEkwPsmnO7jPeSv36LH2FEl872ghqZdi9eBXf-CM3KdigtOayjZzo3jg7RATH3gS-b_Ix5l_sGAkbvisd-ACWlgMRmvAN0A"/>
+<div class="absolute top-2 right-2 bg-yellow-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">60% Match</div>
+</div>
+<div class="p-3">
+<h3 class="text-sm font-semibold text-gray-900 dark:text-white truncate">Smart Watch Pro</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">$399.00</p>
+<button class="mt-2 w-full py-1.5 text-xs font-medium text-primary bg-indigo-50 dark:bg-indigo-900/30 rounded hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors">Recommend</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white mb-3">History</h2>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 p-4 space-y-4">
+<div class="relative pl-4 border-l-2 border-primary">
+<div class="absolute -left-[5px] top-0 w-2.5 h-2.5 rounded-full bg-primary ring-4 ring-white dark:ring-surface-dark"></div>
+<p class="text-xs text-gray-400 mb-1">Dec 14, 2024</p>
+<p class="text-sm text-blue-500 font-medium">Cold Call - Introduction</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Customer showed interest in efficiency tools. Mentioned budget review in Q1.</p>
+</div>
+<div class="relative pl-4 border-l-2 border-red-400">
+<div class="absolute -left-[5px] top-0 w-2.5 h-2.5 rounded-full bg-red-400 ring-4 ring-white dark:ring-surface-dark"></div>
+<p class="text-xs text-gray-400 mb-1">Dec 18, 2024</p>
+<p class="text-sm text-red-500 font-medium">Asking for Prod Detail - Objections</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Found the initial pricing "steep". Need to emphasize value proposition over cost.</p>
+</div>
+<div class="relative pl-4 border-l-2 border-gray-200 dark:border-gray-600">
+<div class="absolute -left-[5px] top-0 w-2.5 h-2.5 rounded-full bg-gray-300 dark:bg-gray-600 ring-4 ring-white dark:ring-surface-dark"></div>
+<p class="text-xs text-gray-400 mb-1">Today, 10:30 AM</p>
+<p class="text-sm text-gray-700 dark:text-gray-200 font-medium">Email Follow-up Sent</p>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-3 gap-3 pt-2">
+<button class="flex flex-col items-center justify-center p-4 bg-surface-light dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-md hover:border-primary/50 dark:hover:border-primary/50 transition-all group">
+<div class="w-10 h-10 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400 mb-2 group-hover:bg-blue-200 dark:group-hover:bg-blue-900/50 transition-colors">
+<span class="material-icons-round text-xl">lightbulb</span>
+</div>
+<span class="text-xs font-semibold text-gray-700 dark:text-gray-300">Daily Tips</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-light dark:bg-surface-dark rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-md hover:border-primary/50 dark:hover:border-primary/50 transition-all group">
+<div class="w-10 h-10 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600 dark:text-orange-400 mb-2 group-hover:bg-orange-200 dark:group-hover:bg-orange-900/50 transition-colors">
+<span class="material-icons-round text-xl">question_answer</span>
+</div>
+<span class="text-xs font-semibold text-gray-700 dark:text-gray-300">FAQ</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-gradient-to-br from-primary to-indigo-700 rounded-xl shadow-md hover:shadow-lg transition-all group relative overflow-hidden">
+<div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white mb-2">
+<span class="material-icons-round text-xl">smart_toy</span>
+</div>
+<span class="text-xs font-bold text-white">Auto Seller</span>
+</button>
+</section>
+</main>
+<nav class="fixed bottom-0 inset-x-0 bg-surface-light/95 dark:bg-surface-dark/95 backdrop-blur-lg border-t border-gray-200 dark:border-gray-800 pb-safe pt-2 px-2 z-50">
+<div class="flex justify-around items-center h-16 max-w-md mx-auto">
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-primary dark:hover:text-primary transition-colors gap-1" href="#">
+<span class="material-icons-round text-2xl">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-primary gap-1" href="#">
+<span class="material-icons-round text-2xl">people</span>
+<span class="text-[10px] font-medium">Customers</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-primary dark:hover:text-primary transition-colors gap-1" href="#">
+<span class="material-icons-round text-2xl">inventory_2</span>
+<span class="text-[10px] font-medium">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-primary dark:hover:text-primary transition-colors gap-1" href="#">
+<span class="material-icons-round text-2xl">trending_up</span>
+<span class="text-[10px] font-medium">Strategies</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-primary dark:hover:text-primary transition-colors gap-1" href="#">
+<span class="material-icons-round text-2xl">more_horiz</span>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>

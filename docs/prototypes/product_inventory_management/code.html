@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AutoSeller - Products</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#607AFB", secondary: "#3B82F6", danger: "#EF4444", "background-light": "#f5f6f8", "background-dark": "#0f1323", "card-light": "#FFFFFF", "card-dark": "#1F2937", "text-light": "#1F2937", "text-dark": "#F9FAFB", "border-light": "#E5E7EB", "border-dark": "#374151"}, fontFamily: {display: "Space Grotesk"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}}}};</script>
+<style>body {
+            -webkit-overflow-scrolling: touch;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark antialiased min-h-screen flex flex-col transition-colors duration-200">
+<header class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-border-light dark:border-border-dark px-4 py-3">
+<div class="flex items-center gap-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors text-gray-600 dark:text-gray-300">
+<span class="material-icons">menu</span>
+</button>
+<div class="flex-1 relative">
+<span class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400">
+<span class="material-icons text-xl">search</span>
+</span>
+<input class="w-full pl-10 pr-4 py-2 bg-white dark:bg-card-dark border border-gray-300 dark:border-gray-600 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent placeholder-gray-400 dark:placeholder-gray-500 text-gray-900 dark:text-white transition-all shadow-sm" placeholder="Search products..." type="text"/>
+</div>
+<button class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center overflow-hidden border border-gray-300 dark:border-gray-600 shadow-sm">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA7weISmtnEPE669wHwrCDugPiSnB2wAL03NLIo1XLkWR1fWOY1MWodu77UIuN3967lf5e7AlyiNu_Ep_8a0EfYjzL7hrAyVkX4pLQ3t3gHU2PmWVOLnThLHAvQZmVug53cFLt9kjTBQthk4Emd_i2iWprWJpVP8c1G_P-yPoVh8ecn4WXGG0mwALUM3_He0xbIr-X1nLt_DpmhNi2K1aBHJuNOtTEluqZX3ToBZNYiZRVWLbM659hvTaKstyFKJyD62pKD_u97g"/>
+</button>
+</div>
+</header>
+<main class="flex-1 px-4 py-6 overflow-y-auto pb-24 space-y-5">
+<div class="flex justify-between items-center mb-2">
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">Product Inventory</h1>
+<button class="text-xs font-medium text-primary bg-primary/10 px-3 py-1 rounded-full hover:bg-primary/20 transition-colors flex items-center gap-1">
+<span class="material-icons text-sm">filter_list</span> Filter
+            </button>
+</div>
+<article class="bg-card-light dark:bg-card-dark rounded-xl shadow-md border border-border-light dark:border-border-dark p-4 transition-transform active:scale-[0.99]">
+<div class="flex gap-4">
+<div class="relative w-24 h-24 flex-shrink-0">
+<img alt="Smart Watch Series X" class="w-full h-full object-cover rounded-lg shadow-sm border border-gray-100 dark:border-gray-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCiWRRxJ9JmZRE1Drv_97kDiCiqfUM-DT3YE_q8ABICpjbWPThLf0Mjyu0vjbUelMbAEAGa9RLs6Tk6Q3O6GhNPWGa80Xcdww5posq7MgXZVR9GcgIIMGz-QJx3sDab7PkOzx6b3QgJKDexBdBM0KAJKasvD6Qzf0XBboUaOEeX3uqJpV4ZO1QFEgFaKVyfkTU4DM8rWRAW9ypzDVPW4cvWKXRrfrPCw4tr9uSf5H-S24TOytLQWV5JlE1LGzq-zqyj67XKUjUog"/>
+<div class="absolute -top-2 -left-2 flex flex-col gap-1">
+<span class="bg-gray-800 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">CN</span>
+<span class="bg-blue-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">US</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h2 class="text-base font-semibold text-gray-900 dark:text-white leading-tight mb-1">Smart Watch Series X</h2>
+<span class="text-xs text-gray-400 dark:text-gray-500">#001</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">
+                                Efficiency Boost
+                            </span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-600 dark:text-gray-300">
+<div class="flex items-center gap-1">
+<span class="material-icons text-[14px] text-gray-400">payments</span>
+<span class="font-medium">$1,234,567</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-icons text-[14px] text-gray-400">people</span>
+<span>1,234 calls</span>
+<span class="text-danger text-[10px] material-icons transform rotate-90">arrow_forward</span>
+</div>
+<div class="col-span-2 flex items-center gap-1 mt-1">
+<span class="material-icons text-[14px] text-gray-400">trending_up</span>
+<span>Turn-rate: <span class="font-bold text-gray-900 dark:text-white">30%</span></span>
+<span class="text-primary text-sm material-icons">arrow_upward</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-border-light dark:border-border-dark flex items-end justify-between">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1 text-[10px] font-medium text-gray-400 uppercase tracking-wide">
+<span class="material-icons text-[12px]">rate_review</span>
+    Customer Feedback
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-green-50 text-green-700 border border-green-200 dark:bg-green-900/20 dark:text-green-300 dark:border-green-800 w-fit">
+<span class="material-icons text-[14px] mr-1.5">thumb_up</span>
+    Good Stuff!
+</span>
+</div>
+<button class="text-gray-400 hover:text-primary dark:hover:text-primary transition-colors mb-1">
+<span class="material-icons">more_horiz</span>
+</button>
+</div>
+</article>
+<article class="bg-card-light dark:bg-card-dark rounded-xl shadow-md border border-border-light dark:border-border-dark p-4 transition-transform active:scale-[0.99]">
+<div class="flex gap-4">
+<div class="relative w-24 h-24 flex-shrink-0">
+<img alt="Noise Cancel Headphones" class="w-full h-full object-cover rounded-lg shadow-sm border border-gray-100 dark:border-gray-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpO9qIQS19v4yQENCPsQRgWKBRaJ-81XK2tBWd2YdFfN5NdAdgsTJAFEWhLcgZ-EHpwgS_sRi6aFyfnpLjF_KMWCsxqAe6mvctDUHJY5h_VKcKtgSt7FlqqxLzETFa49VCLBaKS0nfVJIT7NfbeZSp_NkZfpMc47Xhk36WADsJEb2tvy4RgBIT9BSFpj_MSBsOHIjHW_IWnbAguhlrM-fD_DEkYc3GRJ0unVQWXLlHAI3uO3oi8vvBDStwEevcaetBgSaxawnbsg"/>
+<div class="absolute -top-2 -left-2 flex flex-col gap-1">
+<span class="bg-blue-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">US</span>
+<span class="bg-purple-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">EU</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h2 class="text-base font-semibold text-gray-900 dark:text-white leading-tight mb-1">Pro Headphones G2</h2>
+<span class="text-xs text-gray-400 dark:text-gray-500">#002</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">
+                                Cost Saving
+                            </span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-600 dark:text-gray-300">
+<div class="flex items-center gap-1">
+<span class="material-icons text-[14px] text-gray-400">payments</span>
+<span class="font-medium">$842,100</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-icons text-[14px] text-gray-400">people</span>
+<span>945 calls</span>
+<span class="text-danger text-[10px] material-icons transform rotate-90">arrow_forward</span>
+</div>
+<div class="col-span-2 flex items-center gap-1 mt-1">
+<span class="material-icons text-[14px] text-gray-400">trending_up</span>
+<span>Turn-rate: <span class="font-bold text-gray-900 dark:text-white">12%</span></span>
+<span class="text-danger text-sm material-icons">arrow_downward</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-border-light dark:border-border-dark flex items-end justify-between">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1 text-[10px] font-medium text-gray-400 uppercase tracking-wide">
+<span class="material-icons text-[12px]">rate_review</span>
+    Customer Feedback
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-red-50 text-red-700 border border-red-200 dark:bg-red-900/20 dark:text-red-300 dark:border-red-800 w-fit">
+<span class="material-icons text-[14px] mr-1.5">thumb_down</span>
+    Not so good
+</span>
+</div>
+<button class="text-gray-400 hover:text-primary dark:hover:text-primary transition-colors mb-1">
+<span class="material-icons">more_horiz</span>
+</button>
+</div>
+</article>
+<article class="bg-card-light dark:bg-card-dark rounded-xl shadow-md border border-border-light dark:border-border-dark p-4 transition-transform active:scale-[0.99]">
+<div class="flex gap-4">
+<div class="relative w-24 h-24 flex-shrink-0">
+<img alt="Running Shoes" class="w-full h-full object-cover rounded-lg shadow-sm border border-gray-100 dark:border-gray-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfpwLFVh5JJcAQ4YkmPcR7jFs3AI91USci0Ddg4a4o01K1jiKHSk2L7uFK2RqkQu7_O-BkKYG4x1w9bquogqgnmrDA3hioFscbsq56NLhFTjcBALxyW8ZGBU8HyGd5vf0r58mlecqAPY_ApN1-iMGFmygs-GZjNrk1zV83Ws2EYPi7o1XPFSa50uB8MIuMdkG67Xwhmo73ZSz9adcJWRYA_FC7Z3TwW5El8pH4vS3Hady5uIe6CGRzSZS67S9KJy1xx6gfFYw--A"/>
+<div class="absolute -top-2 -left-2 flex flex-col gap-1">
+<span class="bg-gray-800 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">CN</span>
+<span class="bg-blue-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">US</span>
+<span class="bg-purple-600 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">EU</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h2 class="text-base font-semibold text-gray-900 dark:text-white leading-tight mb-1">Speed Runner 5</h2>
+<span class="text-xs text-gray-400 dark:text-gray-500">#003</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-200">
+                                High Demand
+                            </span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-600 dark:text-gray-300">
+<div class="flex items-center gap-1">
+<span class="material-icons text-[14px] text-gray-400">payments</span>
+<span class="font-medium">$2,105,400</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-icons text-[14px] text-gray-400">people</span>
+<span>3,210 calls</span>
+<span class="text-danger text-[10px] material-icons transform rotate-90">arrow_forward</span>
+</div>
+<div class="col-span-2 flex items-center gap-1 mt-1">
+<span class="material-icons text-[14px] text-gray-400">trending_up</span>
+<span>Turn-rate: <span class="font-bold text-gray-900 dark:text-white">45%</span></span>
+<span class="text-primary text-sm material-icons">arrow_upward</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-border-light dark:border-border-dark flex items-end justify-between">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1 text-[10px] font-medium text-gray-400 uppercase tracking-wide">
+<span class="material-icons text-[12px]">rate_review</span>
+    Customer Feedback
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-green-50 text-green-700 border border-green-200 dark:bg-green-900/20 dark:text-green-300 dark:border-green-800 w-fit">
+<span class="material-icons text-[14px] mr-1.5">thumb_up</span>
+    Good Stuff!
+</span>
+</div>
+<button class="text-gray-400 hover:text-primary dark:hover:text-primary transition-colors mb-1">
+<span class="material-icons">more_horiz</span>
+</button>
+</div>
+</article>
+<article class="bg-card-light dark:bg-card-dark rounded-xl shadow-md border border-border-light dark:border-border-dark p-4 transition-transform active:scale-[0.99]">
+<div class="flex gap-4">
+<div class="relative w-24 h-24 flex-shrink-0">
+<img alt="Mechanical Keyboard" class="w-full h-full object-cover rounded-lg shadow-sm border border-gray-100 dark:border-gray-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDCtANP0L1A3ksHSxOIfKIJuqJ9bLZS51ncd6Vh9ZRtcbWobSOXX_maBh9jaM0fsYcl-NhpdR0WwkB3nIZUWvebTFfirMb0OrV2ukho80HdAcH10ejQ9rAsYx3R1D_DEN1_4cW9-jNSqDxEIQFlQaomE-q_iCV-sx0xxvpyKJF2swaeM6yH9A44EzFVE_l8JMBIBAiTcu-p5iBvUsEKZLHwMQDBlxcxLUNC4v_T-Qvnujf4fVIY0iJV348YW2UhcbxFgVA7TBPVQ"/>
+<div class="absolute -top-2 -left-2 flex flex-col gap-1">
+<span class="bg-gray-800 text-white text-[10px] font-bold px-1.5 py-0.5 rounded shadow-sm">CN</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h2 class="text-base font-semibold text-gray-900 dark:text-white leading-tight mb-1">Mech Keyboard 60%</h2>
+<span class="text-xs text-gray-400 dark:text-gray-500">#004</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200">
+                                Productivity
+                            </span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-600 dark:text-gray-300">
+<div class="flex items-center gap-1">
+<span class="material-icons text-[14px] text-gray-400">payments</span>
+<span class="font-medium">$123,456</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-icons text-[14px] text-gray-400">people</span>
+<span>234 calls</span>
+<span class="text-danger text-[10px] material-icons transform rotate-90">arrow_forward</span>
+</div>
+<div class="col-span-2 flex items-center gap-1 mt-1">
+<span class="material-icons text-[14px] text-gray-400">trending_up</span>
+<span>Turn-rate: <span class="font-bold text-gray-900 dark:text-white">18%</span></span>
+<span class="text-danger text-sm material-icons">arrow_downward</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-border-light dark:border-border-dark flex items-end justify-between">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1 text-[10px] font-medium text-gray-400 uppercase tracking-wide">
+<span class="material-icons text-[12px]">rate_review</span>
+    Customer Feedback
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-red-50 text-red-700 border border-red-200 dark:bg-red-900/20 dark:text-red-300 dark:border-red-800 w-fit">
+<span class="material-icons text-[14px] mr-1.5">thumb_down</span>
+    Not so good
+</span>
+</div>
+<button class="text-gray-400 hover:text-primary dark:hover:text-primary transition-colors mb-1">
+<span class="material-icons">more_horiz</span>
+</button>
+</div>
+</article>
+</main>
+<nav class="fixed bottom-0 w-full bg-card-light dark:bg-card-dark border-t border-border-light dark:border-border-dark px-6 py-2 pb-6 flex justify-between items-center z-50 shadow-lg">
+<a class="flex flex-col items-center gap-1 text-gray-400 hover:text-primary transition-colors group" href="#">
+<span class="material-icons group-hover:-translate-y-1 transition-transform">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 hover:text-primary transition-colors group" href="#">
+<span class="material-icons group-hover:-translate-y-1 transition-transform">people</span>
+<span class="text-[10px] font-medium">Customers</span>
+</a>
+<div class="flex flex-col items-center gap-1 text-primary">
+<div class="relative">
+<div class="absolute -inset-2 bg-primary/20 rounded-full blur-md"></div>
+<span class="relative material-icons text-primary text-2xl">inventory_2</span>
+</div>
+<span class="text-[10px] font-bold">Products</span>
+<span class="w-1 h-1 bg-primary rounded-full mt-0.5"></span>
+</div>
+<a class="flex flex-col items-center gap-1 text-gray-400 hover:text-primary transition-colors group" href="#">
+<span class="material-icons group-hover:-translate-y-1 transition-transform">lightbulb</span>
+<span class="text-[10px] font-medium">Strategies</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-400 hover:text-primary transition-colors group" href="#">
+<span class="material-icons group-hover:-translate-y-1 transition-transform">more_vert</span>
+<span class="text-[10px] font-medium">More</span>
+</a>
+</nav>
+<button class="fixed bottom-24 right-4 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center hover:bg-green-600 transition-colors z-40 active:scale-90">
+<span class="material-icons">add</span>
+</button>
+</body></html>

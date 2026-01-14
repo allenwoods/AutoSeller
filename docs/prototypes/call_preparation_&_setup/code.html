@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AutoSeller - Call Preparation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo 600
+                        "background-light": "#F3F4F6", // Gray 100
+                        "background-dark": "#0F172A", // Slate 900
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1E293B",
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                        "xl": "1rem",
+                        "2xl": "1.5rem",
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                        'glow': '0 0 15px rgba(79, 70, 229, 0.3)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 min-h-screen flex flex-col antialiased transition-colors duration-200">
+<header class="sticky top-0 z-50 bg-surface-light/80 dark:bg-surface-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-700 px-4 py-3 flex items-center justify-between">
+<button class="p-2 -ml-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition-colors">
+<span class="material-icons-round">arrow_back</span>
+</button>
+<h1 class="font-bold text-lg text-slate-900 dark:text-white">Call Preparation</h1>
+<div class="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm shadow-glow ring-2 ring-white dark:ring-slate-800">
+            AS
+        </div>
+</header>
+<main class="flex-1 overflow-y-auto no-scrollbar p-4 space-y-5 pb-24">
+<section class="bg-surface-light dark:bg-surface-dark rounded-xl p-4 shadow-soft border border-slate-100 dark:border-slate-700/50">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center space-x-3">
+<div class="relative">
+<img alt="Customer Avatar" class="w-12 h-12 rounded-full object-cover border-2 border-white dark:border-slate-600 shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATxCUWNnwxV1zdYMR_vC2bpSuNbw34oxeC52en8FWF05FFHA8Q1ckyV9m_-BELOGC7YivrmDsfrKaPE1MshGBtUionoVZjsAEWRfESOvu2BNprSg5vamosBP2IL_A7S358ti7xj6QuOFc6wOguQrmnFGOguhHlItb0MAOekGbnAix73rJVFRM4tbyjjIcrEgrADQnVxPK5oKE0L1Ix6KX3iVIuBileaPW0KtZZSNOhgPnLLOAZ1D9k2bMU3m7XCIOkIZKNRTc55w"/>
+<div class="absolute -bottom-1 -right-1 bg-green-500 w-4 h-4 rounded-full border-2 border-white dark:border-slate-700"></div>
+</div>
+<div>
+<h2 class="font-bold text-slate-900 dark:text-white">James Wilson</h2>
+<p class="text-xs text-slate-500 dark:text-slate-400">CEO at TechFlow</p>
+</div>
+</div>
+<div class="text-right">
+<span class="text-xs font-medium text-slate-400 dark:text-slate-500 uppercase tracking-wider">Opportunity</span>
+<p class="text-sm font-semibold text-primary">Enterprise Plan</p>
+</div>
+</div>
+<div class="h-px bg-slate-100 dark:bg-slate-700 my-3"></div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-500 dark:text-slate-400">Deal Value</span>
+<span class="font-mono font-bold text-slate-900 dark:text-white">$12,450</span>
+</div>
+</section>
+<section class="bg-orange-50 dark:bg-orange-900/20 border-l-4 border-orange-500 rounded-r-xl p-4 shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons-round text-6xl text-orange-500">warning</span>
+</div>
+<div class="relative z-10">
+<div class="flex items-center space-x-2 mb-2">
+<span class="material-icons-round text-orange-600 dark:text-orange-400 text-sm">smart_toy</span>
+<h3 class="font-bold text-orange-800 dark:text-orange-300 text-sm uppercase tracking-wide">AI Insight</h3>
+</div>
+<p class="text-slate-800 dark:text-orange-100 text-sm leading-relaxed font-medium">
+                    "We called this customer before using <span class="bg-orange-200 dark:bg-orange-800/50 px-1.5 py-0.5 rounded text-orange-900 dark:text-orange-100 font-bold text-xs mx-0.5">Male Voice</span>. He hung up immediately."
+                </p>
+<div class="mt-3 flex items-start space-x-2">
+<span class="material-icons-round text-green-600 dark:text-green-400 text-lg">lightbulb</span>
+<p class="text-sm text-slate-700 dark:text-slate-300">
+<span class="font-semibold text-green-700 dark:text-green-400">Recommendation:</span> Switch to <span class="text-primary font-bold">Female Voice</span> (Empathetic Persona).
+                    </p>
+</div>
+</div>
+</section>
+<section>
+<div class="flex justify-between items-end mb-3 px-1">
+<h3 class="font-bold text-slate-900 dark:text-white text-sm uppercase tracking-wide opacity-70">Products to Sell</h3>
+<span class="text-[10px] font-medium text-primary bg-primary/10 px-2 py-0.5 rounded-full">2 Selected</span>
+</div>
+<div class="flex overflow-x-auto no-scrollbar gap-3 -mx-4 px-4 pb-2">
+<button class="flex-none w-32 bg-surface-light dark:bg-surface-dark rounded-xl p-2 border-2 border-primary shadow-md relative group transition-all">
+<div class="absolute -top-1.5 -right-1.5 bg-primary text-white rounded-full p-0.5 shadow-sm z-10">
+<span class="material-icons-round text-xs font-bold">check</span>
+</div>
+<div class="aspect-square rounded-lg bg-slate-100 dark:bg-slate-800 mb-2 overflow-hidden relative">
+<img alt="Smart Watch" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkvJchdKbLiSKVX1GJwUtAemUizpwJCnDIwatttiyhPnVBlJ0WD01oOVIh6CJfUWqTa0seFcWTwEhFVVSoRhl8wjj6zV-ZntY6hhgiQhPjSbxdGYV-6hEZcshfn45tZSy4Lo4FZRnyZiZdTZywmZ8kgjHBoy6aOKd5NrhKcYvXuzgHcNnrmqghvBLbXbZO7UwkJnArlWzjCcDpfCMb8Lsz6wsuI30zJLqVas-TdHrBnwSKLKp0_Eign2SyCvu9INbkNOWA-uf4dg"/>
+</div>
+<div class="text-left">
+<p class="text-xs font-bold text-slate-900 dark:text-white truncate">Smart Watch X</p>
+<p class="text-[10px] text-slate-500 dark:text-slate-400">$399</p>
+</div>
+</button>
+<button class="flex-none w-32 bg-surface-light dark:bg-surface-dark rounded-xl p-2 border-2 border-primary shadow-md relative group transition-all">
+<div class="absolute -top-1.5 -right-1.5 bg-primary text-white rounded-full p-0.5 shadow-sm z-10">
+<span class="material-icons-round text-xs font-bold">check</span>
+</div>
+<div class="aspect-square rounded-lg bg-slate-100 dark:bg-slate-800 mb-2 overflow-hidden relative">
+<img alt="Headphones" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAwNT9nZtnD7fyvvO3VXJFM9uaWKroys9M3QssvqAWm5I4vEmSl7iCc1TfUxnSauMtRVyWUSmHR9WIKvkM1ZqZNzdb0F_c0kuGN4qLweSTg9FIx6_kTcpnpk7VnlQNk0QvooUAFQ_ow_7rukKZibpz3hZ5TiOMwBVyntKfP9FJFX2C_JkMNdMxqsFQ3SuJ4cSSoxg5yqZWPOzNWs-nrUipGLB26vUdvgPeTLvoXYi4u3t6v96PGWa9j6E8eGjCOmeE-w01dXc3yg"/>
+</div>
+<div class="text-left">
+<p class="text-xs font-bold text-slate-900 dark:text-white truncate">Pro Headphones</p>
+<p class="text-[10px] text-slate-500 dark:text-slate-400">$249</p>
+</div>
+</button>
+<button class="flex-none w-32 bg-surface-light dark:bg-surface-dark rounded-xl p-2 border border-slate-200 dark:border-slate-700 shadow-sm relative group hover:border-primary/50 transition-all opacity-80 hover:opacity-100">
+<div class="aspect-square rounded-lg bg-slate-100 dark:bg-slate-800 mb-2 overflow-hidden relative grayscale-[20%]">
+<img alt="Protect Plan" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMFsQTN80sUAfvF9hZ8nWVncHvGl6CQvDbFzAwV0kTePYuRMbi5AFPbOgFYEYy2SoroL1UIDny1YXzcAE6nq1fB2l0dKueCFayF9fPQyWo4PpNMeolh1SVIVH_LxPXNW4saS2TPRTPQwE5yN7WiC-JRXS9XDScqBfHp2uyKknnqnjEwbEziknGan8dJECdDuZjVr6G-gugpayorQHTLjP2OHSxRYeHFJzTQrhzsHmoTQBh4rAvUU38p-KPSVk6MQ-n48_o7CETpw"/>
+</div>
+<div class="text-left">
+<p class="text-xs font-semibold text-slate-700 dark:text-slate-300 truncate">Care+ Plan</p>
+<p class="text-[10px] text-slate-500 dark:text-slate-400">$49/yr</p>
+</div>
+</button>
+<button class="flex-none w-32 bg-surface-light dark:bg-surface-dark rounded-xl p-2 border border-slate-200 dark:border-slate-700 shadow-sm relative group hover:border-primary/50 transition-all opacity-80 hover:opacity-100">
+<div class="aspect-square rounded-lg bg-slate-100 dark:bg-slate-800 mb-2 overflow-hidden relative grayscale-[20%]">
+<img alt="Power Bank" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA95OFhzHqH1oTMEFoMrposXG4oXLZUroNrZkpsnaV19f-8OYEM0yadtzmdBEBFDyWeQhxHunQ0K0bZLxyP3BZ1HgYfWDJMmfU0gVVUKKjN63nmDmeHnjgu9Hl2bG8oEfWe9433IICRC4PvFJE6aLqsnTbCQoQ5vRuj2hazwKQNcUn6zghExIWeRvBHZyzFxWB-zJNSr8duHDVf1DHenakvosc9CTe8ABo6oJOuZXR61ciCuGpKqcDhscjJy8tOmuhdpIREG5u3Qw"/>
+</div>
+<div class="text-left">
+<p class="text-xs font-semibold text-slate-700 dark:text-slate-300 truncate">Power Bank</p>
+<p class="text-[10px] text-slate-500 dark:text-slate-400">$89</p>
+</div>
+</button>
+</div>
+</section>
+<section class="bg-surface-light dark:bg-surface-dark rounded-xl p-5 shadow-soft border border-slate-100 dark:border-slate-700/50">
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<span class="material-icons-round text-primary text-base">strategy</span>
+                    Current Strategy
+                </h3>
+<span class="text-xs bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-2 py-1 rounded-md font-medium">32% Conversion</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded-full bg-purple-100 dark:bg-purple-900/40 flex items-center justify-center text-purple-600 dark:text-purple-300">
+<span class="material-icons-round">record_voice_over</span>
+</div>
+<div>
+<p class="font-semibold text-slate-900 dark:text-white text-sm">Empathetic Listener</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Female Voice • Soft Tone</p>
+</div>
+</div>
+<button class="text-xs font-semibold text-primary hover:text-indigo-500 transition-colors">Change</button>
+</div>
+</section>
+<section class="bg-surface-light dark:bg-surface-dark rounded-xl p-5 shadow-soft border border-slate-100 dark:border-slate-700/50">
+<h3 class="font-bold text-slate-900 dark:text-white mb-3 text-sm">Agent Autonomy Level</h3>
+<div class="grid grid-cols-3 gap-2 p-1 bg-slate-100 dark:bg-slate-800 rounded-lg">
+<button class="relative flex flex-col items-center justify-center py-2 rounded-md text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition-all">
+<span class="font-bold text-sm">L2</span>
+<span class="text-[10px] opacity-70">Assist</span>
+</button>
+<button class="relative bg-white dark:bg-slate-700 shadow-sm flex flex-col items-center justify-center py-2 rounded-md text-primary font-bold ring-1 ring-black/5 dark:ring-white/10 transition-all">
+<span class="text-sm">L3</span>
+<span class="text-[10px] text-primary/80 dark:text-white/80">Auto-Pilot</span>
+<div class="absolute top-1 right-1 w-1.5 h-1.5 bg-green-500 rounded-full"></div>
+</button>
+<button class="relative flex flex-col items-center justify-center py-2 rounded-md text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition-all">
+<span class="font-bold text-sm">L4</span>
+<span class="text-[10px] opacity-70">Full AI</span>
+</button>
+</div>
+<p class="mt-3 text-xs text-center text-slate-500 dark:text-slate-400">
+                L3: Agent handles conversation, you confirm deals.
+            </p>
+</section>
+<section>
+<h3 class="font-bold text-slate-900 dark:text-white mb-3 px-1 text-sm uppercase tracking-wide opacity-70">Call Checklist</h3>
+<div class="space-y-2">
+<label class="flex items-center p-3 bg-surface-light dark:bg-surface-dark rounded-xl border border-transparent hover:border-slate-200 dark:hover:border-slate-700 transition-colors cursor-pointer group">
+<input checked="" class="form-checkbox h-5 w-5 text-primary rounded border-slate-300 dark:border-slate-600 focus:ring-primary focus:ring-offset-0 dark:bg-slate-800 transition-colors" type="checkbox"/>
+<span class="ml-3 text-sm text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-white transition-colors line-through decoration-slate-400 opacity-70">Review purchase history</span>
+</label>
+<label class="flex items-center p-3 bg-surface-light dark:bg-surface-dark rounded-xl border border-transparent hover:border-slate-200 dark:hover:border-slate-700 transition-colors cursor-pointer group">
+<input class="form-checkbox h-5 w-5 text-primary rounded border-slate-300 dark:border-slate-600 focus:ring-primary focus:ring-offset-0 dark:bg-slate-800 transition-colors" type="checkbox"/>
+<span class="ml-3 text-sm text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-white transition-colors">Prepare 15% discount quote</span>
+</label>
+<label class="flex items-center p-3 bg-surface-light dark:bg-surface-dark rounded-xl border border-transparent hover:border-slate-200 dark:hover:border-slate-700 transition-colors cursor-pointer group">
+<input class="form-checkbox h-5 w-5 text-primary rounded border-slate-300 dark:border-slate-600 focus:ring-primary focus:ring-offset-0 dark:bg-slate-800 transition-colors" type="checkbox"/>
+<span class="ml-3 text-sm text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-white transition-colors">Check Competitor Analysis</span>
+</label>
+</div>
+</section>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 p-4 pb-6 z-50">
+<div class="flex gap-3 max-w-lg mx-auto">
+<button class="p-4 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<span class="material-icons-round">edit_note</span>
+</button>
+<button class="flex-1 bg-emerald-500 hover:bg-emerald-600 text-white rounded-2xl py-4 px-6 font-bold text-lg shadow-lg shadow-emerald-500/30 flex items-center justify-center space-x-2 transform active:scale-[0.98] transition-all">
+<span class="material-icons-round">phone_in_talk</span>
+<span>Good idea, Call now</span>
+</button>
+</div>
+</footer>
+</body></html>

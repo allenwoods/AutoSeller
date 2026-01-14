@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Customer Relationship List - AutoSeller</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5", // Indigo-600
+                        "background-light": "#F3F4F6", // Gray-100
+                        "background-dark": "#111827", // Gray-900
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1F2937", // Gray-800
+                        "text-main-light": "#111827",
+                        "text-main-dark": "#F9FAFB",
+                        "text-sub-light": "#6B7280",
+                        "text-sub-dark": "#9CA3AF",
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark font-sans antialiased pb-24 relative overflow-hidden">
+<div class="h-10 w-full bg-background-light dark:bg-background-dark sticky top-0 z-20"></div>
+<header class="px-4 pb-2 sticky top-10 z-20 bg-background-light dark:bg-background-dark">
+<div class="flex items-center gap-3 mb-4">
+<button class="p-2 -ml-2 text-text-main-light dark:text-text-main-dark rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+<span class="material-icons-round text-2xl">menu</span>
+</button>
+<div class="relative flex-1">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3">
+<span class="material-icons-round text-text-sub-light dark:text-text-sub-dark text-xl">search</span>
+</span>
+<input class="w-full py-2.5 pl-10 pr-4 rounded-full border-none bg-white dark:bg-surface-dark shadow-sm text-sm focus:ring-2 focus:ring-primary text-text-main-light dark:text-text-main-dark placeholder-text-sub-light dark:placeholder-text-sub-dark" placeholder="Search customers..." type="text"/>
+</div>
+<button class="p-1 rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden shrink-0">
+<span class="material-icons-round text-3xl text-gray-500 dark:text-gray-400">account_circle</span>
+</button>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar pb-2">
+<button class="px-4 py-1.5 rounded-full bg-primary text-white text-xs font-medium whitespace-nowrap shadow-sm shadow-indigo-500/30">
+                All
+            </button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 text-text-sub-light dark:text-text-sub-dark text-xs font-medium whitespace-nowrap hover:bg-red-50 dark:hover:bg-red-900/20 hover:text-red-600 dark:hover:text-red-400 transition">
+                🔥 Hot Leads
+            </button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 text-text-sub-light dark:text-text-sub-dark text-xs font-medium whitespace-nowrap hover:bg-yellow-50 dark:hover:bg-yellow-900/20 hover:text-yellow-600 dark:hover:text-yellow-400 transition">
+                ⚡ Warm
+            </button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 text-text-sub-light dark:text-text-sub-dark text-xs font-medium whitespace-nowrap">
+                📅 Today's Follow-ups
+            </button>
+</div>
+</header>
+<main class="px-4 space-y-4 pt-2">
+<div class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-700/50">
+<div class="flex gap-4">
+<div class="relative shrink-0">
+<img alt="Profile of John Doe" class="w-14 h-14 rounded-full border-2 border-red-500 p-0.5 bg-white dark:bg-surface-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-6bpQ3iXkBx_Z3-gGbLFpjWAlKs5Nms13v-r5ra53I91lm3XSWfKVLFMKx7xjFUsUa4qRsuQsNJjQzYAkyl8bL-NyLU8YxtODzm3UaIfMoeBP11fT-Ko3uiv6LxM2ZuzZP0u95AKOfrgOoBTb2lr0wrA12d5Nfp90cKsyQYMcHDMuj1ha0GYN57sqJ2_z0NeKv0U5puCgwr2HsNFlWxh2qLSw75ko3cDhu3pwMUioU6vlL5NlgEm4G2mQbmef__CMrxwsdfuGgg"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-red-500 border-2 border-white dark:border-surface-dark rounded-full"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-base font-bold text-text-main-light dark:text-text-main-dark">Michael Chen</h3>
+<p class="text-xs text-text-sub-light dark:text-text-sub-dark">Male, 37 • Tech Entrepreneur</p>
+</div>
+<span class="material-icons-round text-gray-300 dark:text-gray-600 text-lg cursor-pointer">more_horiz</span>
+</div>
+<div class="mt-3 flex flex-wrap items-center gap-2">
+<span class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark">Preference:</span>
+<span class="px-2 py-0.5 rounded-md bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300 text-[10px] font-semibold border border-green-200 dark:border-green-800">
+                            Direct
+                        </span>
+<span class="px-2 py-0.5 rounded-md bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300 text-[10px] font-semibold border border-purple-200 dark:border-purple-800">
+                            Soft Female Voice
+                        </span>
+</div>
+<div class="mt-3 pt-3 border-t border-gray-100 dark:border-gray-700">
+<p class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark mb-1">History:</p>
+<ul class="space-y-1">
+<li class="flex items-center gap-1.5 text-xs text-blue-500 dark:text-blue-400">
+<span class="w-1 h-1 rounded-full bg-blue-500 dark:bg-blue-400"></span>
+                                Dec 14/2024, cold call
+                            </li>
+<li class="flex items-center gap-1.5 text-xs text-red-500 dark:text-red-400 font-medium">
+<span class="w-1 h-1 rounded-full bg-red-500 dark:bg-red-400"></span>
+                                Dec 18/2024, asking for prod detail
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-700/50">
+<div class="flex gap-4">
+<div class="relative shrink-0">
+<img alt="Profile of Sarah Jenkins" class="w-14 h-14 rounded-full border-2 border-yellow-400 p-0.5 bg-white dark:bg-surface-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_a8cC164dHCuVboYTTKoR92c_WQiL7_q7cPan9zbktzSil9W62EpIITb4fT1c_d-qp7s3XRek7KF4oMJOwjScQfCzZikIJa-NrrggG5L1SFKy87yu_w1zHLIUZcJmpZ5EySIkyToIt6dLqWArz-3X_9AbTCsCC8-lEs7iUiuErCi_h3JrLf0dYoPG9Ib-h9yFLy5r_5_vNxdTAJaVoza_IvKVv7K-ZmDXb1uC5B8jgADn9Y48pJ9GiJgsY1qrMl043Jkpd88row"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-yellow-400 border-2 border-white dark:border-surface-dark rounded-full"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-base font-bold text-text-main-light dark:text-text-main-dark">Sarah Jenkins</h3>
+<p class="text-xs text-text-sub-light dark:text-text-sub-dark">Female, 42 • Consultant</p>
+</div>
+<span class="material-icons-round text-gray-300 dark:text-gray-600 text-lg cursor-pointer">more_horiz</span>
+</div>
+<div class="mt-3 flex flex-wrap items-center gap-2">
+<span class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark">Preference:</span>
+<span class="px-2 py-0.5 rounded-md bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 text-[10px] font-semibold border border-blue-200 dark:border-blue-800">
+                            Data Driven
+                        </span>
+<span class="px-2 py-0.5 rounded-md bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300 text-[10px] font-semibold border border-orange-200 dark:border-orange-800">
+                            Positive Last Time
+                        </span>
+</div>
+<div class="mt-3 pt-3 border-t border-gray-100 dark:border-gray-700">
+<p class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark mb-1">History:</p>
+<ul class="space-y-1">
+<li class="flex items-center gap-1.5 text-xs text-blue-500 dark:text-blue-400">
+<span class="w-1 h-1 rounded-full bg-blue-500 dark:bg-blue-400"></span>
+                                Dec 12/2024, intro email sent
+                            </li>
+<li class="flex items-center gap-1.5 text-xs text-gray-500 dark:text-gray-400">
+<span class="w-1 h-1 rounded-full bg-gray-400 dark:bg-gray-500"></span>
+                                Dec 15/2024, scheduled follow up
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-700/50">
+<div class="flex gap-4">
+<div class="relative shrink-0">
+<img alt="Profile of David Ross" class="w-14 h-14 rounded-full border-2 border-blue-300 p-0.5 bg-white dark:bg-surface-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs4Gvza27tDKbQpdWzySHh70DUlBIu0B_oInr-YiVfjoMvz_BVwWAHMALnT7ww6oheO7wqPue2vHKh3qbBxvHvHm7f7DDN8LGdaUIkFdq4WASw-ulA_b4kOpDu2xIlckXViDKzbsQAn99a4f3WgFr9_PIqmcJeLu0qUKd1kqbDBnOu68VtNzBNYbJvXjiovgbpZTOTF8TW7p87dN4ebxEIR2jAAFj5tfQqCw8xpdldazhTCFh5Oi_Jeal4jXDMbG-AG9EKwfMhMQ"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-blue-300 border-2 border-white dark:border-surface-dark rounded-full"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-base font-bold text-text-main-light dark:text-text-main-dark">David Ross</h3>
+<p class="text-xs text-text-sub-light dark:text-text-sub-dark">Male, 29 • Freelancer</p>
+</div>
+<span class="material-icons-round text-gray-300 dark:text-gray-600 text-lg cursor-pointer">more_horiz</span>
+</div>
+<div class="mt-3 flex flex-wrap items-center gap-2">
+<span class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark">Preference:</span>
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 text-[10px] font-semibold border border-gray-200 dark:border-gray-600">
+                            Email Only
+                        </span>
+</div>
+<div class="mt-3 pt-3 border-t border-gray-100 dark:border-gray-700">
+<p class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark mb-1">History:</p>
+<ul class="space-y-1">
+<li class="flex items-center gap-1.5 text-xs text-blue-500 dark:text-blue-400">
+<span class="w-1 h-1 rounded-full bg-blue-500 dark:bg-blue-400"></span>
+                                Nov 28/2024, cold call (No answer)
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-700/50">
+<div class="flex gap-4">
+<div class="relative shrink-0">
+<img alt="Profile of Emily Clark" class="w-14 h-14 rounded-full border-2 border-red-500 p-0.5 bg-white dark:bg-surface-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT04cqOUuuqyo87S-QykUdidFqFy1kXIcy0dICHlhKbd7v2olRmgTU4GCkP6lU8IyZZJYaadDPUEVAHHPUIS0GYbUMfzjWoCfa6zAzqKtbBUpMqtAWkLhoU2iTNdxaQZGXsh7aGSH-teRmXOvrfksDKqHLz1KvBwdcL1QJaSlA7V3rm1V8UDMYObQCg5dI46dP__UnrsYBlcrnW19Ea8MnhC9MUBYX_vYg_VV6r3V8jfS9PiegLYKP-AeqnXRzpA0yvVKwWWOzyw"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-red-500 border-2 border-white dark:border-surface-dark rounded-full"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-base font-bold text-text-main-light dark:text-text-main-dark">Emily Clark</h3>
+<p class="text-xs text-text-sub-light dark:text-text-sub-dark">Female, 31 • Designer</p>
+</div>
+<span class="material-icons-round text-gray-300 dark:text-gray-600 text-lg cursor-pointer">more_horiz</span>
+</div>
+<div class="mt-3 flex flex-wrap items-center gap-2">
+<span class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark">Preference:</span>
+<span class="px-2 py-0.5 rounded-md bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300 text-[10px] font-semibold border border-green-200 dark:border-green-800">
+                            Visual
+                        </span>
+<span class="px-2 py-0.5 rounded-md bg-indigo-100 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 text-[10px] font-semibold border border-indigo-200 dark:border-indigo-800">
+                            Quick Decisions
+                        </span>
+</div>
+<div class="mt-3 pt-3 border-t border-gray-100 dark:border-gray-700">
+<p class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark mb-1">History:</p>
+<ul class="space-y-1">
+<li class="flex items-center gap-1.5 text-xs text-red-500 dark:text-red-400 font-medium">
+<span class="w-1 h-1 rounded-full bg-red-500 dark:bg-red-400"></span>
+                                Dec 19/2024, requested demo ASAP
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 pb-safe pt-2 px-2 z-30">
+<div class="grid grid-cols-5 h-16 items-center pb-2">
+<a class="flex flex-col items-center justify-center gap-1 text-text-sub-light dark:text-text-sub-dark hover:text-primary dark:hover:text-primary transition group" href="#">
+<span class="material-icons-round text-2xl group-hover:-translate-y-0.5 transition-transform">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-icons-round text-2xl">people</span>
+<span class="text-[10px] font-medium">Customers</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-sub-light dark:text-text-sub-dark hover:text-primary dark:hover:text-primary transition group" href="#">
+<span class="material-icons-round text-2xl group-hover:-translate-y-0.5 transition-transform">inventory_2</span>
+<span class="text-[10px] font-medium">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-sub-light dark:text-text-sub-dark hover:text-primary dark:hover:text-primary transition group" href="#">
+<span class="material-icons-round text-2xl group-hover:-translate-y-0.5 transition-transform">lightbulb</span>
+<span class="text-[10px] font-medium">Strategies</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-sub-light dark:text-text-sub-dark hover:text-primary dark:hover:text-primary transition group" href="#">
+<span class="material-icons-round text-2xl group-hover:-translate-y-0.5 transition-transform">more_horiz</span>
+<span class="text-[10px] font-medium">More</span>
+</a>
+</div>
+</nav>
+<button class="fixed right-4 bottom-20 shadow-lg shadow-indigo-500/40 bg-primary text-white p-4 rounded-full z-20 hover:scale-105 transition active:scale-95 flex items-center justify-center">
+<span class="material-icons-round text-2xl">add</span>
+</button>
+<div class="fixed inset-0 z-40 bg-black/60 backdrop-blur-[2px] transition-opacity"></div>
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-surface-light dark:bg-surface-dark rounded-t-[2rem] shadow-2xl transform transition-transform border-t border-white/10 overflow-hidden pb-safe">
+<div class="w-full flex justify-center pt-3 pb-1" id="modal-handle">
+<div class="w-12 h-1.5 bg-gray-300 dark:bg-gray-600 rounded-full"></div>
+</div>
+<div class="px-6 pt-2 pb-12 space-y-6">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="text-xl font-bold text-text-main-light dark:text-text-main-dark tracking-tight">Add Customer</h2>
+<p class="text-sm text-text-sub-light dark:text-text-sub-dark mt-0.5">Choose a method to proceed</p>
+</div>
+<button class="p-2 -mr-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-500 hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+<span class="material-icons-round">close</span>
+</button>
+</div>
+<div class="grid gap-4">
+<button class="flex items-center gap-4 p-4 rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800/40 hover:border-primary hover:bg-indigo-50 dark:hover:bg-indigo-900/10 active:scale-[0.98] transition-all group text-left shadow-sm">
+<div class="w-14 h-14 rounded-2xl bg-indigo-100 dark:bg-indigo-500/20 text-primary dark:text-indigo-400 flex items-center justify-center shrink-0 shadow-sm border border-indigo-100 dark:border-indigo-500/20">
+<span class="material-icons-round text-2xl">edit_note</span>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-base text-text-main-light dark:text-text-main-dark group-hover:text-primary transition-colors">Manual Entry</h3>
+<p class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark mt-0.5">Fill in customer details directly</p>
+</div>
+<span class="material-icons-round text-gray-300 dark:text-gray-600 group-hover:text-primary transition-colors">chevron_right</span>
+</button>
+<button class="flex items-center gap-4 p-4 rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800/40 hover:border-[#00A1E0] hover:bg-blue-50 dark:hover:bg-blue-900/10 active:scale-[0.98] transition-all group text-left shadow-sm">
+<div class="w-14 h-14 rounded-2xl bg-blue-50 dark:bg-blue-500/20 text-[#00A1E0] dark:text-blue-400 flex items-center justify-center shrink-0 shadow-sm border border-blue-100 dark:border-blue-500/20">
+<span class="material-icons-round text-3xl">cloud</span>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-base text-text-main-light dark:text-text-main-dark group-hover:text-[#00A1E0] transition-colors">Import from Salesforce</h3>
+<p class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark mt-0.5">Sync contacts from CRM</p>
+</div>
+<span class="material-icons-round text-gray-300 dark:text-gray-600 group-hover:text-[#00A1E0] transition-colors">chevron_right</span>
+</button>
+<button class="flex items-center gap-4 p-4 rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800/40 hover:border-emerald-500 hover:bg-emerald-50 dark:hover:bg-emerald-900/10 active:scale-[0.98] transition-all group text-left shadow-sm">
+<div class="w-14 h-14 rounded-2xl bg-emerald-100 dark:bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 shadow-sm border border-emerald-100 dark:border-emerald-500/20">
+<span class="material-icons-round text-2xl">smart_toy</span>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-base text-text-main-light dark:text-text-main-dark group-hover:text-emerald-500 transition-colors">Create Mock Customer</h3>
+<p class="text-xs font-medium text-text-sub-light dark:text-text-sub-dark mt-0.5">Practice sales with AI profile</p>
+</div>
+<span class="material-icons-round text-gray-300 dark:text-gray-600 group-hover:text-emerald-500 transition-colors">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

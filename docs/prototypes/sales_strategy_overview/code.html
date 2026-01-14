@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sales Strategy Overview - AutoSeller</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#4F46E5", // Indigo-600
+              secondary: "#10B981", // Emerald-500
+              danger: "#EF4444", // Red-500
+              "background-light": "#F3F4F6", // Gray-100
+              "background-dark": "#111827", // Gray-900
+              "surface-light": "#FFFFFF",
+              "surface-dark": "#1F2937", // Gray-800
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem", // 12px
+              xl: "1rem", // 16px
+            },
+          },
+        },
+      };
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }.hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 min-h-screen flex flex-col font-display antialiased selection:bg-primary selection:text-white">
+<header class="sticky top-0 z-30 bg-surface-light/95 dark:bg-surface-dark/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-700 px-4 py-3 shadow-sm">
+<div class="flex items-center justify-between gap-3 mb-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+<span class="material-icons text-gray-600 dark:text-gray-300">menu</span>
+</button>
+<div class="relative flex-1">
+<span class="absolute inset-y-0 left-3 flex items-center pointer-events-none">
+<span class="material-icons text-gray-400 text-sm">search</span>
+</span>
+<input class="w-full py-2 pl-10 pr-4 bg-gray-100 dark:bg-gray-800 border-none rounded-full text-sm focus:ring-2 focus:ring-primary/50 text-gray-800 dark:text-gray-100 placeholder-gray-500 transition-all" placeholder="Search strategies..." type="text"/>
+</div>
+<button class="relative p-1 rounded-full border-2 border-transparent hover:border-gray-200 dark:hover:border-gray-600 transition-colors">
+<img alt="User Avatar" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP1yyRgoP9U3fwepODpZCC5lbkSpw9zBBUBOl4kFJhglx6lTlIGEMLKLIbOgXJGOSr8a8D9c5MeZDmf89GIfcYOApP2IdxIzd_GKftNkWXNmmu9EbKRGsf61UhIlP5oCjDVXfCRtw1LeW3uFlKVBiMTjiJFRYEPBnkGRNabRTpPhYnb4IsltAE4UM-pojJLRswGto3Aoe97muNd5qQVatD9JGiEO4DzWUFd7S2fpiCYeoQmYBcpx_9urOyOLL2OxevWPEZUttAAA"/>
+<span class="absolute top-0 right-0 block h-2.5 w-2.5 rounded-full ring-2 ring-white dark:ring-gray-800 bg-green-500"></span>
+</button>
+</div>
+<div class="flex gap-2 overflow-x-auto hide-scrollbar pb-1">
+<button class="px-4 py-1.5 bg-primary text-white text-xs font-medium rounded-full whitespace-nowrap shadow-sm shadow-primary/30">All</button>
+<button class="px-4 py-1.5 bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 text-gray-600 dark:text-gray-300 text-xs font-medium rounded-full whitespace-nowrap">High Yield</button>
+<button class="px-4 py-1.5 bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 text-gray-600 dark:text-gray-300 text-xs font-medium rounded-full whitespace-nowrap">New Items</button>
+<button class="px-4 py-1.5 bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 text-gray-600 dark:text-gray-300 text-xs font-medium rounded-full whitespace-nowrap">Drafts</button>
+</div>
+</header>
+<main class="flex-1 px-4 py-6 space-y-4 pb-24">
+<div class="flex items-center justify-between">
+<h1 class="text-xl font-bold tracking-tight">Active Strategies</h1>
+<span class="text-xs text-gray-500 dark:text-gray-400 bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded-md">4 Active</span>
+</div>
+<div class="group relative bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 p-4 transition-all hover:shadow-md hover:border-primary/30">
+<div class="flex items-start justify-between mb-3">
+<div class="flex gap-3">
+<div class="w-12 h-12 rounded-lg bg-indigo-50 dark:bg-indigo-900/30 flex items-center justify-center shrink-0">
+<span class="material-icons text-indigo-500 dark:text-indigo-400">trending_up</span>
+</div>
+<div>
+<h3 class="font-semibold text-gray-900 dark:text-white leading-tight">Q4 High-End Bundle</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Multi-channel • US/EU</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300">
+                        Healthy
+                     </span>
+<span class="text-[10px] text-gray-400 mt-1">Updated 2h ago</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-y-3 gap-x-4 mb-4">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Total Sell</span>
+<span class="text-lg font-bold text-gray-900 dark:text-white">$123,456</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Cost</span>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">$456,789</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Reach-out</span>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">1,234 calls</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Turn-rate</span>
+<div class="flex items-center gap-1">
+<span class="text-sm font-bold text-gray-900 dark:text-white">30%</span>
+<span class="material-icons text-green-500 text-sm">arrow_upward</span>
+</div>
+</div>
+</div>
+<div class="mb-4">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-medium text-gray-600 dark:text-gray-300 flex items-center gap-1">
+<span class="material-icons text-[14px] text-primary">analytics</span> Strategy Effectiveness
+                    </span>
+<span class="text-xs font-bold text-green-600 dark:text-green-400">72%</span>
+</div>
+<div class="w-full bg-gray-100 dark:bg-gray-700 rounded-full h-1.5">
+<div class="bg-gradient-to-r from-green-400 to-green-600 h-1.5 rounded-full" style="width: 72%"></div>
+</div>
+<p class="text-[10px] text-gray-500 mt-1 italic">"A/B test: Variant B showing +15% conversion lift."</p>
+</div>
+<div class="border-t border-gray-100 dark:border-gray-700/50 pt-3">
+<p class="text-[10px] text-gray-400 mb-2">Linked Items</p>
+<div class="flex gap-2">
+<button class="flex items-center gap-1 px-3 py-1.5 bg-gray-50 hover:bg-gray-100 dark:bg-gray-800 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-lg text-xs font-medium transition-colors text-gray-700 dark:text-gray-300">
+<span>Luxury Watch</span>
+</button>
+<button class="flex items-center gap-1 px-3 py-1.5 bg-gray-50 hover:bg-gray-100 dark:bg-gray-800 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-lg text-xs font-medium transition-colors text-gray-700 dark:text-gray-300">
+<span>Leather Bag</span>
+</button>
+<button class="w-7 h-7 flex items-center justify-center rounded-lg bg-gray-50 dark:bg-gray-800 border border-dashed border-gray-300 dark:border-gray-600 text-gray-400 hover:text-primary hover:border-primary transition-colors">
+<span class="material-icons text-xs">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group relative bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 p-4 transition-all hover:shadow-md hover:border-primary/30">
+<div class="flex items-start justify-between mb-3">
+<div class="flex gap-3">
+<div class="w-12 h-12 rounded-lg bg-orange-50 dark:bg-orange-900/30 flex items-center justify-center shrink-0">
+<span class="material-icons text-orange-500 dark:text-orange-400">campaign</span>
+</div>
+<div>
+<h3 class="font-semibold text-gray-900 dark:text-white leading-tight">Flash Sale - Electronics</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Email • Global</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-yellow-100 text-yellow-800 dark:bg-yellow-900/30 dark:text-yellow-300">
+                        Review
+                     </span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-y-3 gap-x-4 mb-4">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Total Sell</span>
+<span class="text-lg font-bold text-gray-900 dark:text-white">$89,200</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Cost</span>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">$12,500</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Reach-out</span>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">5,400 emails</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Turn-rate</span>
+<div class="flex items-center gap-1">
+<span class="text-sm font-bold text-gray-900 dark:text-white">12%</span>
+<span class="material-icons text-red-500 text-sm">arrow_downward</span>
+</div>
+</div>
+</div>
+<div class="mb-4">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-medium text-gray-600 dark:text-gray-300 flex items-center gap-1">
+<span class="material-icons text-[14px] text-yellow-500">warning</span> Optimization Needed
+                    </span>
+<span class="text-xs font-bold text-yellow-600 dark:text-yellow-400">45%</span>
+</div>
+<div class="w-full bg-gray-100 dark:bg-gray-700 rounded-full h-1.5">
+<div class="bg-gradient-to-r from-yellow-400 to-yellow-600 h-1.5 rounded-full" style="width: 45%"></div>
+</div>
+<p class="text-[10px] text-gray-500 mt-1 italic">"Click-through rate dropped by 3% this week."</p>
+</div>
+<div class="border-t border-gray-100 dark:border-gray-700/50 pt-3">
+<p class="text-[10px] text-gray-400 mb-2">Linked Items</p>
+<div class="flex gap-2 flex-wrap">
+<button class="flex items-center gap-1 px-3 py-1.5 bg-gray-50 hover:bg-gray-100 dark:bg-gray-800 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-lg text-xs font-medium transition-colors text-gray-700 dark:text-gray-300">
+<span>Headphones</span>
+</button>
+<button class="flex items-center gap-1 px-3 py-1.5 bg-gray-50 hover:bg-gray-100 dark:bg-gray-800 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-lg text-xs font-medium transition-colors text-gray-700 dark:text-gray-300">
+<span>Speaker</span>
+</button>
+<button class="flex items-center gap-1 px-3 py-1.5 bg-gray-50 hover:bg-gray-100 dark:bg-gray-800 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-lg text-xs font-medium transition-colors text-gray-700 dark:text-gray-300">
+<span>Charger</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group relative bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 p-4 transition-all hover:shadow-md hover:border-primary/30 opacity-75 hover:opacity-100">
+<div class="absolute -right-1 -top-1">
+<span class="material-icons text-gray-300 dark:text-gray-600 text-6xl opacity-10 rotate-12 pointer-events-none">pause_circle</span>
+</div>
+<div class="flex items-start justify-between mb-3">
+<div class="flex gap-3">
+<div class="w-12 h-12 rounded-lg bg-gray-100 dark:bg-gray-800 flex items-center justify-center shrink-0">
+<span class="material-icons text-gray-500 dark:text-gray-400">storefront</span>
+</div>
+<div>
+<h3 class="font-semibold text-gray-900 dark:text-white leading-tight">Local Market Pop-up</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">In-person • CN/US</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300">
+                        Paused
+                     </span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-y-3 gap-x-4 mb-4 opacity-70 grayscale-[0.5]">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Total Sell</span>
+<span class="text-lg font-bold text-gray-900 dark:text-white">$34,100</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Cost</span>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">$8,200</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Reach-out</span>
+<span class="text-sm font-medium text-gray-700 dark:text-gray-300">450 visitors</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 font-semibold">Turn-rate</span>
+<div class="flex items-center gap-1">
+<span class="text-sm font-bold text-gray-900 dark:text-white">45%</span>
+<span class="material-icons text-gray-400 text-sm">remove</span>
+</div>
+</div>
+</div>
+<div class="mb-4 opacity-70">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">
+                        Previous Effectiveness
+                    </span>
+<span class="text-xs font-bold text-gray-500 dark:text-gray-400">60%</span>
+</div>
+<div class="w-full bg-gray-100 dark:bg-gray-700 rounded-full h-1.5">
+<div class="bg-gray-400 h-1.5 rounded-full" style="width: 60%"></div>
+</div>
+</div>
+<div class="border-t border-gray-100 dark:border-gray-700/50 pt-3">
+<p class="text-[10px] text-gray-400 mb-2">Linked Items</p>
+<div class="flex gap-2">
+<button class="flex items-center gap-1 px-3 py-1.5 bg-gray-50 hover:bg-gray-100 dark:bg-gray-800 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-lg text-xs font-medium transition-colors text-gray-700 dark:text-gray-300">
+<span>Handmade Vase</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 w-full bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-700 pb-safe-area pt-2 px-6 z-40">
+<div class="flex justify-between items-center max-w-md mx-auto h-16 pb-2">
+<a class="flex flex-col items-center gap-1 group w-16" href="#">
+<span class="material-icons text-gray-400 dark:text-gray-500 group-hover:text-primary transition-colors text-2xl">home</span>
+<span class="text-[10px] font-medium text-gray-500 dark:text-gray-400 group-hover:text-primary">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 group w-16" href="#">
+<span class="material-icons text-gray-400 dark:text-gray-500 group-hover:text-primary transition-colors text-2xl">people</span>
+<span class="text-[10px] font-medium text-gray-500 dark:text-gray-400 group-hover:text-primary">Customers</span>
+</a>
+<div class="relative -top-6">
+<button class="w-14 h-14 bg-primary text-white rounded-full shadow-lg shadow-primary/40 flex items-center justify-center hover:scale-105 transition-transform">
+<span class="material-icons text-3xl">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 group w-16" href="#">
+<span class="material-icons text-gray-400 dark:text-gray-500 group-hover:text-primary transition-colors text-2xl">inventory_2</span>
+<span class="text-[10px] font-medium text-gray-500 dark:text-gray-400 group-hover:text-primary">Products</span>
+</a>
+<a class="flex flex-col items-center gap-1 group w-16" href="#">
+<span class="material-icons text-primary dark:text-primary text-2xl">lightbulb</span>
+<span class="text-[10px] font-medium text-primary dark:text-primary">Strategies</span>
+</a>
+</div>
+</nav>
+<div class="h-6 w-full bg-surface-light dark:bg-surface-dark fixed bottom-0 z-30"></div>
+
+</body></html>

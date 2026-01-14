@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AutoSeller - Live AI Call</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#10b981", // Emerald 500
+                        secondary: "#3b82f6", // Blue 500
+                        warning: "#f59e0b", // Amber 500
+                        danger: "#ef4444", // Red 500
+                        "background-light": "#f3f4f6", // Gray 100
+                        "background-dark": "#0f172a", // Slate 900
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e293b", // Slate 800
+                        "bubble-user-light": "#d1fae5", // Emerald 100
+                        "bubble-user-dark": "#064e3b", // Emerald 900
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'countdown': 'width 3s linear forwards',
+                    },
+                    keyframes: {
+                        width: {
+                            '0%': { width: '100%' },
+                            '100%': { width: '0%' },
+                        }
+                    }
+                },
+            },
+        };
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }.no-scrollbar {
+            -ms-overflow-style: none;scrollbar-width: none;}
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-body text-gray-800 dark:text-gray-200 h-screen w-full overflow-hidden flex flex-col transition-colors duration-200">
+<header class="bg-surface-light dark:bg-surface-dark shadow-sm z-20 px-4 pt-12 pb-3 border-b border-gray-200 dark:border-slate-700 flex-none">
+<div class="flex justify-between items-center mb-3">
+<div class="flex items-center gap-3">
+<button class="p-1 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 transition">
+<span class="material-icons-round text-gray-600 dark:text-gray-300">arrow_back</span>
+</button>
+<div>
+<h1 class="text-sm font-semibold text-gray-900 dark:text-white leading-tight">Live: John Doe</h1>
+<p class="text-xs text-gray-500 dark:text-gray-400">Strategy: <span class="text-primary font-medium">Aggressive Growth</span></p>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-red-50 dark:bg-red-900/30 px-3 py-1 rounded-full border border-red-100 dark:border-red-900">
+<span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+<span class="text-xs font-mono font-medium text-red-600 dark:text-red-400">02:14</span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-1 px-1">
+<div class="h-1 flex-1 rounded-full bg-primary"></div> 
+<div class="h-1 flex-1 rounded-full bg-primary"></div> 
+<div class="h-1 flex-1 rounded-full bg-primary"></div> 
+<div class="h-1 flex-1 rounded-full bg-warning animate-pulse-slow"></div> 
+<div class="h-1 flex-1 rounded-full bg-gray-200 dark:bg-slate-600"></div> 
+</div>
+<div class="flex justify-between text-[10px] text-gray-400 mt-1 px-1">
+<span>Open</span>
+<span class="font-bold text-warning">Objection</span>
+<span>Close</span>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto no-scrollbar p-4 space-y-6 relative pb-40">
+<div class="space-y-3 opacity-70">
+<div class="flex items-center justify-center">
+<span class="text-xs font-medium text-gray-400 dark:text-slate-500 bg-gray-100 dark:bg-slate-800 px-3 py-1 rounded-full">Call Preparation</span>
+</div>
+<div class="bg-orange-50 dark:bg-orange-900/20 border border-orange-100 dark:border-orange-800/50 rounded-xl p-3 flex gap-3">
+<span class="material-icons-round text-orange-500 text-xl mt-0.5">history_edu</span>
+<div>
+<p class="text-xs text-orange-800 dark:text-orange-200 leading-relaxed">
+<span class="font-bold">History:</span> Last call hung up immediately on <span class="bg-orange-200 dark:bg-orange-800 px-1 rounded text-[10px] uppercase font-bold">Male Voice</span>. 
+                        System automatically switched to <span class="text-primary font-bold">Female Voice</span>.
+                    </p>
+</div>
+</div>
+<div class="bg-primary/10 border border-primary/20 rounded-xl p-3 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-icons-round text-primary text-xl">check_circle</span>
+<span class="text-xs font-medium text-primary dark:text-emerald-400">Context Loaded: Selling "SaaS Bundle A"</span>
+</div>
+</div>
+</div>
+<div class="relative flex py-2 items-center">
+<div class="flex-grow border-t border-gray-200 dark:border-slate-700"></div>
+<span class="flex-shrink-0 mx-4 text-gray-400 dark:text-slate-500 text-[10px] uppercase tracking-wider">Conversation Begin</span>
+<div class="flex-grow border-t border-gray-200 dark:border-slate-700"></div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-end">
+<div class="max-w-[85%] bg-primary text-white rounded-2xl rounded-tr-sm px-4 py-3 shadow-md">
+<p class="text-sm">Hello, this is Sarah calling from AutoSeller. How are you today?</p>
+</div>
+</div>
+<div class="flex justify-start">
+<div class="max-w-[85%] bg-surface-light dark:bg-surface-dark border border-gray-100 dark:border-slate-700 text-gray-800 dark:text-gray-200 rounded-2xl rounded-tl-sm px-4 py-3 shadow-sm">
+<p class="text-sm">I'm fine, but I'm in a meeting.</p>
+</div>
+</div>
+<div class="flex justify-end">
+<div class="max-w-[85%] bg-primary text-white rounded-2xl rounded-tr-sm px-4 py-3 shadow-md">
+<p class="text-sm">I understand. I just need 30 seconds to show you how we can automate your sales process.</p>
+</div>
+</div>
+<div class="flex justify-start group relative">
+<div class="w-8 h-8 rounded-full bg-gray-300 dark:bg-slate-600 flex items-center justify-center text-xs font-bold mr-2 self-end mb-1">JD</div>
+<div class="max-w-[80%] relative">
+<div class="absolute -inset-1 bg-red-500/20 dark:bg-red-500/30 blur-md rounded-2xl animate-pulse"></div>
+<div class="relative bg-surface-light dark:bg-surface-dark border border-red-200 dark:border-red-900/50 text-gray-800 dark:text-gray-200 rounded-2xl rounded-bl-sm px-4 py-3 shadow-sm">
+<p class="text-sm font-medium">Look, I'm busy. <span class="bg-red-100 dark:bg-red-900/40 text-red-600 dark:text-red-400 px-1 rounded">Don't waste my time</span>.</p>
+</div>
+<div class="absolute -top-3 left-0 bg-red-500 text-white text-[10px] px-2 py-0.5 rounded-full shadow-sm flex items-center gap-1">
+<span class="material-icons-round text-[10px]">warning</span> Frustrated
+                    </div>
+</div>
+</div>
+<div class="h-32"></div>
+</div>
+</main>
+<div class="absolute bottom-20 left-4 right-4 z-30">
+<div class="bg-surface-light dark:bg-surface-dark rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.2)] dark:shadow-[0_10px_40px_-10px_rgba(0,0,0,0.5)] border border-primary/30 dark:border-primary/40 overflow-hidden ring-1 ring-primary/20 backdrop-blur-xl">
+<div class="bg-gradient-to-r from-primary/10 to-transparent p-3 flex justify-between items-center border-b border-gray-100 dark:border-slate-700/50">
+<div class="flex items-center gap-2">
+<span class="material-icons-round text-primary text-base animate-spin" style="animation-duration: 3s;">smart_toy</span>
+<span class="text-xs font-bold text-primary tracking-wide uppercase">AI Rebuttal • Objection Detected</span>
+</div>
+<div class="flex items-center gap-1 text-[10px] text-gray-400">
+<span class="material-icons-round text-[10px]">timer</span>
+<span>Auto-play in 3s</span>
+</div>
+</div>
+<div class="p-4">
+<p class="text-sm text-gray-600 dark:text-gray-300 mb-1 text-xs uppercase tracking-wide font-semibold">Suggested Response:</p>
+<p class="text-base font-medium text-gray-900 dark:text-white leading-snug">
+                    "I totally respect that. If I can't prove value in <span class="text-primary">1 minute</span>, I'll hang up myself. Fair?"
+                </p>
+</div>
+<div class="relative h-12 flex">
+<div class="absolute bottom-0 left-0 h-1 bg-gray-200 dark:bg-slate-700 w-full z-0"></div>
+<div class="absolute bottom-0 left-0 h-1 bg-primary w-full z-10 animate-countdown origin-left"></div>
+<button class="flex-1 flex items-center justify-center gap-2 text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-slate-700/50 border-r border-gray-100 dark:border-slate-700 z-20 text-sm font-medium transition">
+<span class="material-icons-round text-sm">edit</span> Edit
+                </button>
+<button class="flex-[2] flex items-center justify-center gap-2 bg-primary/10 hover:bg-primary/20 text-primary dark:text-emerald-400 z-20 text-sm font-bold transition group">
+<span class="material-icons-round group-hover:scale-110 transition-transform">play_arrow</span>
+                    Use This (Space)
+                </button>
+</div>
+</div>
+</div>
+<footer class="bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-slate-700 p-3 pb-6 z-40 flex items-center gap-3">
+<button class="w-10 h-10 rounded-full bg-gray-100 dark:bg-slate-700 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-primary transition">
+<span class="material-icons-round">add</span>
+</button>
+<div class="flex-1 relative">
+<input class="w-full bg-gray-100 dark:bg-slate-800 border-none rounded-full py-2.5 pl-4 pr-10 text-sm text-gray-800 dark:text-white focus:ring-2 focus:ring-primary/50 placeholder-gray-400 dark:placeholder-slate-500" placeholder="Type or speak manually..." type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-gray-400 hover:text-primary transition">
+<span class="material-icons-round text-lg">mic</span>
+</button>
+</div>
+<button class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/30 hover:bg-emerald-600 transition transform active:scale-95">
+<span class="material-icons-round text-xl ml-0.5">send</span>
+</button>
+</footer>
+
+</body></html>
