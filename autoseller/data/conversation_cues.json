@@ -1,0 +1,52 @@
+{
+  "objection_cues": [
+    {
+      "trigger_reason": "Objection Detected",
+      "cue_type": "rebuttal",
+      "responses": [
+        "I totally respect that. If I can't prove value in 1 minute, I'll hang up myself. Fair?",
+        "I understand you're busy. What if I could show you how to save 5 hours every week in just 30 seconds?",
+        "That's completely fair. Let me ask you one quick question - are you happy with your current conversion rates?"
+      ]
+    },
+    {
+      "trigger_reason": "Price Concern",
+      "cue_type": "value_prop",
+      "responses": [
+        "I hear you on the price. But let me share some numbers - our average client sees a 3x ROI in the first 90 days.",
+        "The investment is significant, but so are the results. Would it help if I shared how companies like yours typically see returns?"
+      ]
+    },
+    {
+      "trigger_reason": "Time Constraint",
+      "cue_type": "reschedule",
+      "responses": [
+        "I understand this isn't the best time. When would work better for a 10-minute call this week?",
+        "No problem at all. I'll send you a quick email summary - would Thursday or Friday afternoon work for a follow-up?"
+      ]
+    }
+  ],
+  "keywords": {
+    "objection": ["busy", "meeting", "no time", "waste", "not interested", "don't call"],
+    "price": ["expensive", "price", "cost", "budget", "afford"],
+    "time": ["later", "call back", "another time", "not now"]
+  },
+  "default_checklist": [
+    {
+      "text": "Review purchase history",
+      "is_completed": false
+    },
+    {
+      "text": "Prepare discount quote if needed",
+      "is_completed": false
+    },
+    {
+      "text": "Check competitor analysis",
+      "is_completed": false
+    },
+    {
+      "text": "Review customer preferences",
+      "is_completed": false
+    }
+  ]
+}

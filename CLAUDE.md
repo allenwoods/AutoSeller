@@ -23,8 +23,8 @@ This is a monorepo with two main components:
 # Install backend dependencies
 cd autoseller && uv sync
 
-# Run backend dev server (http://localhost:8000)
-cd autoseller && uv run uvicorn main:app --reload --host 0.0.0.0 --port 8000
+# Run backend dev server (http://localhost:18001)
+cd autoseller && uv run uvicorn main:app --reload --host 0.0.0.0 --port 18001
 
 # Run backend tests
 cd autoseller && uv run pytest
@@ -243,7 +243,7 @@ import { cn } from "@/lib/utils"
 ## Important Notes
 
 - The backend uses CORS middleware to allow frontend dev servers
-- API base URL in development: `http://localhost:8000`
+- API base URL in development: `http://localhost:18001`
 - Frontend dev server: `http://localhost:5173` (Vite default)
 - The design document is in Chinese but contains critical UX specifications
 - No database configured yet - start with in-memory or add SQLAlchemy/Prisma as needed

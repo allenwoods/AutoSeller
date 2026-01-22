@@ -1,33 +1,50 @@
-import { useState } from 'react'
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Layout } from '@/components/layout';
+import {
+  HomePage,
+  CustomersPage,
+  CustomerDetailPage,
+  ConversationPreparePage,
+  ConversationOngoingPage,
+  ConversationAnalyzePage,
+  ProductsPage,
+  ProductDetailPage,
+  StrategiesPage,
+  StrategyDetailPage,
+  MorePage,
+  SettingsPage,
+  CallHistoryPage,
+  AnalyticsPage,
+} from '@/pages';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <div className="min-h-screen bg-background text-foreground">
-      <div className="container mx-auto px-4 py-8">
-        <h1 className="text-4xl font-bold mb-4">AutoSeller</h1>
-        <p className="text-muted-foreground mb-8">
-          Welcome to AutoSeller Web Application
-        </p>
-        <div className="flex items-center gap-4">
-          <button
-            onClick={() => setCount(count - 1)}
-            className="px-4 py-2 bg-secondary text-secondary-foreground rounded-md hover:bg-secondary/80"
-          >
-            -
-          </button>
-          <span className="text-2xl font-semibold">{count}</span>
-          <button
-            onClick={() => setCount(count + 1)}
-            className="px-4 py-2 bg-primary text-primary-foreground rounded-md hover:bg-primary/90"
-          >
-            +
-          </button>
-        </div>
-      </div>
-    </div>
-  )
+    <BrowserRouter>
+      <Routes>
+        {/* Main tabs with layout */}
+        <Route element={<Layout />}>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/customers" element={<CustomersPage />} />
+          <Route path="/products" element={<ProductsPage />} />
+          <Route path="/strategies" element={<StrategiesPage />} />
+          <Route path="/more" element={<MorePage />} />
+        </Route>
+
+        {/* Detail pages without tab bar */}
+        <Route path="/customers/:customerId" element={<CustomerDetailPage />} />
+        <Route path="/products/:productId" element={<ProductDetailPage />} />
+        <Route path="/strategies/:strategyId" element={<StrategyDetailPage />} />
+        <Route path="/settings" element={<SettingsPage />} />
+        <Route path="/history" element={<CallHistoryPage />} />
+        <Route path="/analytics" element={<AnalyticsPage />} />
+
+        {/* Conversation flow (3 stages) */}
+        <Route path="/conversation/prepare/:customerId" element={<ConversationPreparePage />} />
+        <Route path="/conversation/ongoing/:conversationId" element={<ConversationOngoingPage />} />
+        <Route path="/conversation/analyze/:conversationId" element={<ConversationAnalyzePage />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;

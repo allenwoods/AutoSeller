@@ -48,13 +48,13 @@ install-frontend:
 # Development
 dev:
 	@echo "Starting both backend and frontend dev servers..."
-	@echo "Backend will run on http://localhost:8000"
+	@echo "Backend will run on http://localhost:18001"
 	@echo "Frontend will run on http://localhost:5173"
 	@make -j2 dev-backend dev-frontend
 
 dev-backend:
 	@echo "Starting backend dev server..."
-	cd autoseller && uv run uvicorn main:app --reload --host 0.0.0.0 --port 8000
+	cd autoseller && uv run uvicorn main:app --reload --host 0.0.0.0 --port 18001
 
 dev-frontend:
 	@echo "Starting frontend dev server..."

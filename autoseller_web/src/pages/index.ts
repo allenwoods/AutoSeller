@@ -1,0 +1,14 @@
+export { HomePage } from './HomePage';
+export { CustomersPage } from './CustomersPage';
+export { CustomerDetailPage } from './CustomerDetailPage';
+export { ConversationPreparePage } from './ConversationPreparePage';
+export { ConversationOngoingPage } from './ConversationOngoingPage';
+export { ConversationAnalyzePage } from './ConversationAnalyzePage';
+export { ProductsPage } from './ProductsPage';
+export { ProductDetailPage } from './ProductDetailPage';
+export { StrategiesPage } from './StrategiesPage';
+export { StrategyDetailPage } from './StrategyDetailPage';
+export { MorePage } from './MorePage';
+export { SettingsPage } from './SettingsPage';
+export { CallHistoryPage } from './CallHistoryPage';
+export { AnalyticsPage } from './AnalyticsPage';

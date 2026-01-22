@@ -1,0 +1,89 @@
+{
+  "automation_levels": [
+    {
+      "level": "L2",
+      "name": "Assist",
+      "description": "Suggestions appear, you confirm."
+    },
+    {
+      "level": "L3",
+      "name": "Auto-Pilot",
+      "description": "Agent handles conversation, you confirm deals."
+    },
+    {
+      "level": "L4",
+      "name": "Full AI",
+      "description": "Fully autonomous with notifications."
+    }
+  ],
+  "simulated_customer_responses": [
+    "I'm fine, but I'm in a meeting.",
+    "Look, I'm busy. Don't waste my time.",
+    "How much does it cost?",
+    "That sounds interesting, tell me more.",
+    "I'll think about it and get back to you.",
+    "We're already using a competitor's solution.",
+    "Send me some more information via email.",
+    "Who else in my industry is using this?"
+  ],
+  "demo_messages": [
+    {
+      "role": "agent",
+      "content": "Hello, this is Sarah calling from AutoSeller. How are you today?",
+      "emotion": null
+    },
+    {
+      "role": "customer",
+      "content": "I'm fine, but I'm in a meeting.",
+      "emotion": "neutral"
+    },
+    {
+      "role": "agent",
+      "content": "I understand. I just need 30 seconds to show you how we can automate your sales process.",
+      "emotion": null
+    },
+    {
+      "role": "customer",
+      "content": "Look, I'm busy. Don't waste my time.",
+      "emotion": "frustrated"
+    }
+  ],
+  "menu_items": [
+    {
+      "icon": "palette",
+      "label": "Brand Vibe & Persona",
+      "path": "/settings",
+      "description": "Customize AI voice and tone"
+    },
+    {
+      "icon": "tune",
+      "label": "Automation Settings",
+      "path": "/settings",
+      "description": "Configure autonomy levels"
+    },
+    {
+      "icon": "history",
+      "label": "Call History",
+      "path": "/history",
+      "description": "Review past conversations"
+    },
+    {
+      "icon": "analytics",
+      "label": "Analytics",
+      "path": "/analytics",
+      "description": "Performance insights"
+    },
+    {
+      "icon": "help_outline",
+      "label": "Help & Support",
+      "path": "/",
+      "description": "Get assistance"
+    },
+    {
+      "icon": "info_outline",
+      "label": "About",
+      "path": "/",
+      "description": "App information"
+    }
+  ]
+}
